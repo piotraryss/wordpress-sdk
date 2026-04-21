@@ -1,0 +1,3531 @@
+# Copyright (C) 2025 freemius
+# This file is distributed under the same license as the freemius package.
+# Translators:
+# Piotr Aryss <piotr.aryss@gmail.com>, 2026
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress SDK\n"
+"Report-Msgid-Bugs-To: https://github.com/Freemius/wordpress-sdk/issues\n"
+"POT-Creation-Date: 2025-09-15 07:44+0000\n"
+"PO-Revision-Date: 2026-04-21 12:00+0000\n"
+"Last-Translator: Piotr Aryss <piotr.aryss@gmail.com>, 2026\n"
+"Language-Team: Polish (Poland) "
+"(http://app.transifex.com/freemius/wordpress-sdk/language/pl_PL/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: "
+"get_text_inline;get_text_x_inline:1,2c;$this->get_text_inline;$this->get_"
+"text_x_inline:1,2c;$this->_fs->get_text_inline;$this->_fs->get_text_x_"
+"inline:1,2c;$this->fs->get_text_inline;$this->fs->get_text_x_inline:1,2c;$"
+"fs->get_text_inline;$fs->get_text_x_inline:1,2c;$this->_parent->get_text_"
+"inline;$this->_parent->get_text_x_inline:1,2c;fs_text_inline;fs_echo_"
+"inline;fs_esc_js_inline;fs_esc_attr_inline;fs_esc_attr_echo_inline;fs_esc_"
+"html_inline;fs_esc_html_echo_inline;fs_text_x_inline:1,2c;fs_echo_x_inline:1"
+",2c;fs_esc_attr_x_inline:1,2c;fs_esc_js_x_inline:1,2c;fs_esc_js_echo_x_"
+"inline:1,2c;fs_esc_html_x_inline:1,2c;fs_esc_html_echo_x_inline:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+#: includes/class-freemius.php1821, templates/account.php:943
+msgid ""
+"An update to a Beta version will replace your installed version of %s with "
+"the latest Beta release - use with caution, and not on production sites. "
+"You have been warned."
+msgstr ""
+"Aktualizacja do wersji beta zastąpi zainstalowaną wersję %s najnowszym "
+"wydaniem beta — używaj ostrożnie i nie na stronach produkcyjnych. "
+"Zostałeś ostrzeżony."
+
+#: includes/class-freemius.php:1828
+msgid "Would you like to proceed with the update?"
+msgstr "Czy chcesz kontynuować aktualizację?"
+
+#: includes/class-freemius.php:2053
+msgid ""
+"Freemius SDK couldn't find the plugin's main file. Please contact "
+"sdk@freemius.com with the current error."
+msgstr ""
+"Freemius SDK nie mógł znaleźć głównego pliku wtyczki. Skontaktuj się z "
+"sdk@freemius.com podając szczegóły błędu."
+
+#: includes/class-freemius.php2055, includes/fs-plugin-info-dialog.php:1513
+msgid "Error"
+msgstr "Błąd"
+
+#: includes/class-freemius.php:2501
+msgid "I found a better %s"
+msgstr "Znalazłem lepszy %s"
+
+#: includes/class-freemius.php:2503
+msgid "What's the %s's name?"
+msgstr "Jak nazywa się %s?"
+
+#: includes/class-freemius.php:2509
+msgid "It's a temporary %s - I'm troubleshooting an issue"
+msgstr "To tymczasowy %s - rozwiązuję problem"
+
+#: includes/class-freemius.php:2511
+msgid "Deactivation"
+msgstr "Dezaktywacja"
+
+#: includes/class-freemius.php:2512
+msgid "Theme Switch"
+msgstr "Zmiana motywu"
+
+#: includes/class-freemius.php2521, templates/forms/resend-key.php24,
+#: templates/forms/user-change.php:29
+msgid "Other"
+msgstr "Inne"
+
+#: includes/class-freemius.php:2529
+msgid "I no longer need the %s"
+msgstr "Nie potrzebuję już %s"
+
+#: includes/class-freemius.php:2536
+msgid "I only needed the %s for a short period"
+msgstr "Potrzebowałem %s tylko przez krótki okres"
+
+#: includes/class-freemius.php:2542
+msgid "The %s broke my site"
+msgstr "%s zepsuł moją stronę"
+
+#: includes/class-freemius.php:2549
+msgid "The %s suddenly stopped working"
+msgstr "%s nagle przestał działać"
+
+#: includes/class-freemius.php:2559
+msgid "I can't pay for it anymore"
+msgstr "Nie mogę już za to płacić"
+
+#: includes/class-freemius.php:2561
+msgid "What price would you feel comfortable paying?"
+msgstr "Jaką cenę uważałbyś za odpowiednią?"
+
+#: includes/class-freemius.php:2567
+msgid "I don't like to share my information with you"
+msgstr "Nie chcę udostępniać Ci moich informacji"
+
+#: includes/class-freemius.php:2588
+msgid "The %s didn't work"
+msgstr "%s nie działał"
+
+#: includes/class-freemius.php:2598
+msgid "I couldn't understand how to make it work"
+msgstr "Nie potrafiłem go uruchomić"
+
+#: includes/class-freemius.php:2606
+msgid "The %s is great, but I need specific feature that you don't support"
+msgstr "%s jest świetny, ale potrzebuję funkcji, której nie obsługujesz"
+
+#: includes/class-freemius.php:2608
+msgid "What feature?"
+msgstr "Jaką funkcję?"
+
+#: includes/class-freemius.php:2612
+msgid "The %s is not working"
+msgstr "%s nie działa"
+
+#: includes/class-freemius.php:2614
+msgid "Kindly share what didn't work so we can fix it for future users..."
+msgstr ""
+"Prosim podziel się, co nie działało, abyśmy mogli to naprawić dla przyszłych "
+"użytkowników..."
+
+#: includes/class-freemius.php:2618
+msgid "It's not what I was looking for"
+msgstr "To nie jest tego, czego szukałem"
+
+#: includes/class-freemius.php:2620
+msgid "What you've been looking for?"
+msgstr "Czego szukałeś?"
+
+#: includes/class-freemius.php:2624
+msgid "The %s didn't work as expected"
+msgstr "%s nie działał zgodnie z oczekiwaniami"
+
+#: includes/class-freemius.php:2626
+msgid "What did you expect?"
+msgstr "Czego się spodziewałeś?"
+
+#: includes/class-freemius.php:4547
+#. translators: %s: License type (e.g. you have a professional license)
+msgid "You have purchased a %s license."
+msgstr "Zakupiłeś licencję %s."
+
+#: includes/class-freemius.php:4551
+msgid ""
+" The %s's %sdownload link%s, license key, and installation instructions "
+"have been sent to %s. If you can't find the email after 5 min, please check "
+"your spam box."
+msgstr ""
+" %s %slink do pobrania%s, klucz licencji i instrukcje instalacji "
+"zostały wysłane do %s. Jeśli nie znajdziesz e-maila po 5 minutach, sprawdź "
+"swoją skrzynkę spam."
+
+#: includes/class-freemius.php:4857
+msgid ""
+"There was an unexpected API error while processing your request. Please try "
+"again in a few minutes and if it still doesn't work, contact the %s's "
+"author with the following:"
+msgstr ""
+"Wystąpił nieoczekiwany błąd API podczas przetwarzania Twojego żądania. Spróbuj "
+"ponownie za kilka minut i jeśli nadal nie działa, skontaktuj się z autorem %s z "
+"następującymi:"
+
+#: includes/class-freemius.php:5498
+#. translators: %s: License type (e.g. you have a professional license)
+msgid "You have a %s license."
+msgstr "Masz licencję %s."
+
+#: includes/class-freemius.php:5471
+msgid "Premium %s version was successfully activated."
+msgstr "Wersja premium %s została pomyślnie aktywowana."
+
+#: includes/class-freemius.php:5789
+msgid ""
+"%s free trial was successfully cancelled. Since the add-on is premium only "
+"it was automatically deactivated. If you like to use it in the future, "
+"you'll have to purchase a license."
+msgstr ""
+"Bezpłatna wersja próbna %s została pomyślnie anulowana. Ponieważ dodatek "
+"jest tylko premium, został automatycznie dezaktywowany. Jeśli chcesz go używać w "
+"przyszłości, będziesz musiał zakupić licencję."
+
+#: includes/class-freemius.php:5793
+msgid ""
+"%s is a premium only add-on. You have to purchase a license first before "
+"activating the plugin."
+msgstr ""
+"%s jest tylko dodatkiem premium. Musisz najpierw zakupić licencję przed "
+"aktywacją wtyczki."
+
+#: includes/class-freemius.php5802, templates/add-ons.php186,
+#: templates/account/partials/addon.php:386
+msgid "More information about %s"
+msgstr "Więcej informacji o %s"
+
+#: includes/class-freemius.php:5803
+msgid "Purchase License"
+msgstr "Kup licencję"
+
+#: includes/class-freemius.php:6819
+#. translators: %3$s: What the user is expected to receive via email (e.g.:
+#. "the installation instructions" or "a license key")
+msgid ""
+"You should receive %3$s for %1$s to your mailbox at %2$s in the next 5 "
+"minutes."
+msgstr ""
+"Powinieneś otrzymać %1$s dla %2$s do swojej skrzynki pocztowej pod %3%s w ciągu "
+"następnych 5 minut."
+
+#: includes/class-freemius.php:6836
+#. translators: %s: activation link (e.g.: <a>Click here</a>)
+msgid "%s to activate the license once you get it."
+msgstr "%s, aby aktywować licencję po jej otrzymaniu."
+
+#: includes/class-freemius.php:6857
+msgid ""
+"If you didn't get the email, try checking your spam folder or search for "
+"emails from %4$s."
+msgstr ""
+"Jeśli nie otrzymałeś e-maila, sprawdź folder spam lub szukaj e-maili od %4$s."
+
+#: includes/class-freemius.php:6859
+msgid "Thanks for upgrading."
+msgstr "Dzięki za ulepszenie."
+
+#: includes/class-freemius.php:6810
+msgid ""
+"You should receive a confirmation email for %1$s to your mailbox at %2$s. "
+"Please make sure you click the button in that email to %3$s."
+msgstr ""
+"Powinieneś otrzymać e-mail potwierdzający dla %1$s do swojej skrzynki pocztowej "
+"pod %2$s. Upewnij się, że klikniesz przycisk w tym e-mailu, aby %3$s."
+
+#: includes/class-freemius.php:6813
+msgid "start the trial"
+msgstr "rozpocznij wersję próbną"
+
+#: includes/class-freemius.php6814, templates/connect.php:208
+msgid "complete the opt-in"
+msgstr "zakończ rejestrację"
+
+#: includes/class-freemius.php:6816
+msgid "Thanks!"
+msgstr "Dzięki!"
+
+#: includes/class-freemius.php:6995
+msgid "You are just one step away - %s"
+msgstr "Jesteś o jeden krok od - %s"
+
+#: includes/class-freemius.php:7080
+msgid "We made a few tweaks to the %s, %s"
+msgstr "Wprowadziliśmy kilka ulepszeń do %s, %s"
+
+#: includes/class-freemius.php:7084
+msgid "Opt in to make \"%s\" better!"
+msgstr "Zgódź się, aby \"%s\" był lepszy!"
+
+#: includes/class-freemius.php:7505
+msgid "The upgrade of %s was successfully completed."
+msgstr "Aktualizacja %s została pomyślnie zakończona."
+
+#: includes/class-freemius.php10283, includes/class-fs-plugin-updater.php1113,
+#: includes/class-fs-plugin-updater.php1335,
+#: includes/class-fs-plugin-updater.php1328,
+#: templates/auto-installation.php:32
+msgid "Add-On"
+msgstr "Dodatek"
+
+#: includes/class-freemius.php10285, templates/account.php407,
+#: templates/account.php415, templates/debug.php478, templates/debug.php:713
+msgid "Plugin"
+msgstr "Wtyczka"
+
+#: includes/class-freemius.php10286, templates/account.php408,
+#: templates/account.php416, templates/debug.php478, templates/debug.php713,
+#: templates/forms/deactivation/form.php:107
+msgid "Theme"
+msgstr "Motyw"
+
+#: includes/class-freemius.php:13371
+msgid ""
+"An unknown error has occurred while trying to toggle the license's "
+"white-label mode."
+msgstr ""
+"Wystąpił nieznany błąd podczas próby przełączenia trybu white-label "
+"licencji."
+
+#: includes/class-freemius.php:13385
+msgid ""
+"Your %s license was flagged as white-labeled to hide sensitive information "
+"from the WP Admin (e.g. your email, license key, prices, billing address & "
+"invoices). If you ever wish to revert it back, you can easily do it through "
+"your %s. If this was a mistake you can also %s."
+msgstr ""
+"Twoja licencja %s została oznaczona jako white-label, aby ukryć wrażliwe "
+"informacje przed WP Admin (np. Twój e-mail, klucz licencji, ceny, adres "
+"fakturacji i faktury). Jeśli kiedykolwiek chcesz to cofnąć, możesz łatwo "
+"zrobić to przez swój %s. Jeśli to był błąd, możesz również %s."
+
+#: includes/class-freemius.php13390,
+#: templates/account/partials/disconnect-button.php:84
+msgid "User Dashboard"
+msgstr "Panel użytkownika"
+
+#: includes/class-freemius.php:13391
+msgid "revert it now"
+msgstr "cofnij teraz"
+
+#: includes/class-freemius.php:13449
+msgid "An unknown error has occurred while trying to set the user's beta mode."
+msgstr "Wystąpił nieoczekiwany błąd podczas ustawiania trybu beta użytkownika."
+
+#: includes/class-freemius.php:13536
+msgid "Invalid new user ID or email address."
+msgstr "Nieprawidłowe ID użytkownika lub adres e-mail."
+
+#: includes/class-freemius.php:13566
+msgid ""
+"Sorry, we could not complete the email update. Another user with the same "
+"email is already registered."
+msgstr ""
+"Przepraszamy, ale nie mogliśmy zakończyć aktualizacji e-maila. Inny użytkownik z "
+"tym samym adresem e-mail jest już zarejestrowany."
+
+#: includes/class-freemius.php:13567
+msgid ""
+"If you would like to give up the ownership of the %s's account to %s click "
+"the Change Ownership button."
+msgstr ""
+"Jeśli chcesz zrezygnować z własności konta %s na rzecz %s, kliknij "
+"przycisk Zmień właściciela."
+
+#: includes/class-freemius.php:13574
+msgid "Change Ownership"
+msgstr "Zmień właściciela"
+
+#: includes/class-freemius.php:14193
+msgid "Invalid site details collection."
+msgstr "Nieprawidłowa kolekcja szczegółów strony."
+
+#: includes/class-freemius.php:14315
+msgid ""
+"We can't see any active licenses associated with that email address, are "
+"you sure it's the right address?"
+msgstr ""
+"Nie widzimy żadnych aktywnych licencji powiązanych z tym adresem e-mail, czy "
+"jesteś pewien, że to prawidłowy adres?"
+
+#: includes/class-freemius.php:14313
+msgid ""
+"We couldn't find your email address in the system, are you sure it's the "
+"right address?"
+msgstr ""
+"Nie mogliśmy znaleźć Twojego adresu e-mail w systemie, czy jesteś pewien, że to "
+"prawidłowy adres?"
+
+#: includes/class-freemius.php:14619
+msgid ""
+"Account is pending activation. Please check your email and click the link "
+"to activate your account and then submit the affiliate form again."
+msgstr ""
+"Konto oczekuje na aktywację. Sprawdź swój e-mail i kliknij link, "
+"aby aktywować konto, a następnie ponownie wyślij formularz partnerski."
+
+#: includes/class-freemius.php14745,
+#: templates/forms/premium-versions-upgrade-handler.php:46
+msgid "Renew your license now"
+msgstr "Odnów swoją licencję teraz"
+
+#: includes/class-freemius.php14733,
+#: templates/forms/premium-versions-upgrade-handler.php:47
+msgid "Buy a license now"
+msgstr "Kup licencję teraz"
+
+#: includes/class-freemius.php:14749
+msgid "%s to access version %s security & feature updates, and support."
+msgstr "%s, aby uzyskać dostęp do aktualizacji bezpieczeństwa i funkcji wersji %s oraz wsparcie."
+
+#: includes/class-freemius.php:17462
+msgid "%s opt-in was successfully completed."
+msgstr "%s opt-in został pomyślnie zakończony."
+
+#: includes/class-freemius.php17486, includes/class-freemius.php:21479
+msgid "Your trial has been successfully started."
+msgstr "Twoja wersja próbna została pomyślnie uruchomiona."
+
+#: includes/class-freemius.php:17476
+msgid "Your account was successfully activated with the %s plan."
+msgstr "Twoje konto zostało pomyślnie aktywowane z planem %s."
+
+#: includes/class-freemius.php18120, includes/class-freemius.php18240,
+#: includes/class-freemius.php:18417
+msgid "Couldn't activate %s."
+msgstr "Nie można aktywować %s."
+
+#: includes/class-freemius.php18121, includes/class-freemius.php18241,
+#: includes/class-freemius.php:18418
+msgid "Please contact us with the following message:"
+msgstr "Skontaktuj się z nami z następującą wiadomością:"
+
+#: includes/class-freemius.php18237, templates/forms/data-debug-mode.php:162
+msgid "An unknown error has occurred."
+msgstr "Wystąpił nieznany błąd."
+
+#: includes/class-freemius.php18779, includes/class-freemius.php:24314
+msgid "Upgrade"
+msgstr "Aktualizacja"
+
+#: includes/class-freemius.php:18787
+msgid "Pricing"
+msgstr "Cennik"
+
+#: includes/class-freemius.php:18785
+msgid "Start Trial"
+msgstr "Rozpocznij wersję próbną"
+
+#: includes/class-freemius.php18869, includes/class-freemius.php:18871
+msgid "Affiliation"
+msgstr "Afiliacja"
+
+#: includes/class-freemius.php18899, includes/class-freemius.php18901,
+#: templates/account.php260, templates/debug.php:440
+msgid "Account"
+msgstr "Konto"
+
+#: includes/class-freemius.php18927, includes/class-freemius.php18916,
+#: includes/class-freemius.php18918,
+#: includes/customizer/class-fs-customizer-support-section.php:60
+msgid "Contact Us"
+msgstr "Skontaktuj się z nami"
+
+#: includes/class-freemius.php18941, includes/class-freemius.php18943,
+#: includes/class-freemius.php24328, templates/account.php130,
+#: templates/account/partials/addon.php:49
+msgid "Add-Ons"
+msgstr "Dodatki"
+
+#: includes/class-freemius.php19210,
+#: includes/customizer/class-fs-customizer-support-section.php:67
+msgid "Support Forum"
+msgstr "Forum wsparcia"
+
+#: includes/class-freemius.php:20241
+msgid "Your email has been successfully verified - you are AWESOME!"
+msgstr "Twój e-mail został pomyślnie zweryfikowany - jesteś niesamowity!"
+
+#: includes/class-freemius.php:20754
+msgid "seems like the key you entered doesn't match our records."
+msgstr "wydaje się, że wprowadzony klucz nie pasuje do naszych zapisów."
+
+#: includes/class-freemius.php:20778
+msgid ""
+"Debug mode was successfully enabled and will be automatically disabled in "
+"60 min. You can also disable it earlier by clicking the \"Stop Debug\" link."
+msgstr ""
+"Tryb debugowania został pomyślnie włączony i zostanie automatycznie wyłączony po "
+"60 min. Możesz go również wyłączyć wcześniej, klikając link \"Zatrzymaj debug\"."
+
+#: includes/class-freemius.php:21013
+msgid "Your %s Add-on plan was successfully upgraded."
+msgstr "Twój plan dodatku %s został pomyślnie ulepszony."
+
+#: includes/class-freemius.php:21015
+#. translators: %s:product name, e.g. Facebook add-on was successfully...
+msgid "%s Add-on was successfully purchased."
+msgstr "Dodatek %s został pomyślnie zakupiony."
+
+#: includes/class-freemius.php:21018
+msgid "Download the latest version"
+msgstr "Pobierz najnowszą wersję"
+
+#: includes/class-freemius.php:21136
+msgid ""
+"It seems like one of the authentication parameters is wrong. Update your "
+"Public Key, Secret Key & User ID, and try again."
+msgstr ""
+"Wydaje się, że jeden z parametrów uwierzytelniania jest błędny. Zaktualizuj swój "
+"Klucz publiczny, Klucz tajny i ID użytkownika i spróbuj ponownie."
+
+#: includes/class-freemius.php21136, includes/class-freemius.php21549,
+#: includes/class-freemius.php21657, includes/class-freemius.php:21744
+msgid "Error received from the server:"
+msgstr "Błąd otrzymany z serwera:"
+
+#: includes/class-freemius.php:21390
+msgid ""
+"It looks like you are still on the %s plan. If you did upgrade or change "
+"your plan, it's probably an issue on our side - sorry."
+msgstr ""
+"Wygląda na to, że nadal korzystasz z planu %s. Jeśli dokonałeś ulepszenia lub zmiany "
+"swojego planu, prawdopodobnie jest to problem z naszej strony - przepraszamy."
+
+#: includes/class-freemius.php:21396
+msgid ""
+msgstr ""
+"I have upgraded my account but when I try to Sync the License, the plan "
+"remains %s."
+msgstr "Ulepszyłem moje konto, ale gdy próbuję zsynchronizować licencję, plan pozostaje %s."
+
+#: includes/class-freemius.php21400, includes/class-freemius.php:21458
+msgid "Please contact us here"
+msgstr "Skontaktuj się z nami tutaj"
+
+#: includes/class-freemius.php:21428
+msgid "Your plan was successfully changed to %s."
+msgstr "Twój plan został pomyślnie zmieniony na %s."
+
+#: includes/class-freemius.php:21444
+msgid "Your license has expired. You can still continue using the free %s forever."
+msgstr "Twoja licencja wygasła. Nadal możesz kontynuować używanie bezpłatnej wersji %s bez ograniczeń."
+
+#: includes/class-freemius.php:21446
+#. translators: %1$s: product title; %2$s, %3$s: wrapping HTML anchor element;
+#. %4$s: 'plugin', 'theme', or 'add-on'.
+msgid ""
+"Your license has expired. %1$sUpgrade now%2$s to continue using the %3$s "
+"without interruptions."
+msgstr ""
+"Twoja licencja wygasła. %1$sUlepsz teraz%2$s, aby kontynuować używanie %3$s "
+"bez przerw."
+
+#: includes/class-freemius.php:21454
+msgid ""
+"Your license has been cancelled. If you think it's a mistake, please "
+"contact support."
+msgstr ""
+"Twoja licencja została anulowana. Jeśli uważasz, że to błąd, skontaktuj się "
+"z wsparciem."
+
+#: includes/class-freemius.php:21467
+msgid ""
+"Your license has expired. You can still continue using all the %s features, "
+"but you'll need to renew your license to continue getting updates and "
+"support."
+msgstr ""
+"Twoja licencja wygasła. Nadal możesz kontynuować używanie wszystkich funkcji %s, "
+"ale będziesz musiał odnowić licencję, aby kontynuować otrzymywanie aktualizacji i "
+"wsparcia."
+
+#: includes/class-freemius.php:21493
+msgid ""
+"Your free trial has expired. You can still continue using all our free "
+"features."
+msgstr ""
+"Twoja wersja próbna wygasła. Nadal możesz kontynuować używanie wszystkich naszych "
+"bezpłatnych funkcji."
+
+#: includes/class-freemius.php:21495
+#. translators: %1$s: product title; %2$s, %3$s: wrapping HTML anchor element;
+#. %4$s: 'plugin', 'theme', or 'add-on'.
+msgid ""
+"Your free trial has expired. %1$sUpgrade now%2$s to continue using the %3$s "
+"without interruptions."
+msgstr ""
+"Twoja wersja próbna wygasła. %1$sUlepsz teraz%2$s, aby kontynuować używanie %3$s "
+"bez przerw."
+
+#: includes/class-freemius.php:21541
+msgid ""
+"Your server is blocking the access to Freemius' API, which is crucial for "
+"%1$s synchronization. Please contact your host to whitelist the following "
+"domains:%2$s"
+msgstr ""
+"Twój serwer blokuje dostęp do API Freemius, co jest kluczowe dla "
+"synchronizacji %1$s. Skontaktuj się z administratorem hosta, aby dodać następujące "
+"domeny do białej listy:%2$s"
+
+#: includes/class-freemius.php:21543
+msgid "Show error details"
+msgstr "Pokaż szczegóły błędu"
+
+#: includes/class-freemius.php:21653
+msgid "It looks like the license could not be activated."
+msgstr "Wygląda na to, że licencji nie można było aktywować."
+
+#: includes/class-freemius.php:21695
+msgid "Your license was successfully activated."
+msgstr "Twoja licencja została pomyślnie aktywowana."
+
+#: includes/class-freemius.php:21719
+msgid "It looks like your site currently doesn't have an active license."
+msgstr "Wygląda na to, że Twoja strona obecnie nie ma aktywnej licencji."
+
+#: includes/class-freemius.php:21743
+msgid "It looks like the license deactivation failed."
+msgstr "Wygląda na to, że dezaktywacja licencji nie powiodła się."
+
+#: includes/class-freemius.php:21772
+msgid "Your %s license was successfully deactivated."
+msgstr "Twoja licencja %s została pomyślnie dezaktywowana."
+
+#: includes/class-freemius.php:21773
+msgid "Your license was successfully deactivated, you are back to the %s plan."
+msgstr "Twoja licencja została pomyślnie dezaktywowana, wróciłeś do planu %s."
+
+#: includes/class-freemius.php:21776
+msgid "O.K"
+msgstr "OK"
+
+#: includes/class-freemius.php:21829
+msgid ""
+"Seems like we are having some temporary issue with your subscription "
+"cancellation. Please try again in few minutes."
+msgstr ""
+"Wygląda na to, że mamy tymczasowy problem z anulowaniem Twojej "
+"subskrypcji. Spróbuj ponownie za kilka minut."
+
+#: includes/class-freemius.php:21838
+msgid ""
+"Your subscription was successfully cancelled. Your %s plan license will "
+"expire in %s."
+msgstr ""
+"Twoja subskrypcja została pomyślnie anulowana. Licencja planu %s wygaśnie za %s."
+
+#: includes/class-freemius.php:21881
+msgid "You are already running the %s in a trial mode."
+msgstr "Już testujesz %s."
+
+#: includes/class-freemius.php:21893
+msgid "You already utilized a trial before."
+msgstr "Już wcześniej korzystałeś z wersji próbnej."
+
+#: includes/class-freemius.php:21932
+msgid "None of the %s's plans supports a trial period."
+msgstr "Żaden z planów %s nie obsługuje okresu próbnego."
+
+#: includes/class-freemius.php:21908
+msgid "Plan %s do not exist, therefore, can't start a trial."
+msgstr "Plan %s nie istnieje, dlatego nie można rozpocząć wersji próbnej."
+
+#: includes/class-freemius.php:21920
+msgid "Plan %s does not support a trial period."
+msgstr "Plan %s nie obsługuje okresu próbnego."
+
+#: includes/class-freemius.php:21994
+msgid ""
+"It looks like you are not in trial mode anymore so there's nothing to "
+"cancel :)"
+msgstr ""
+"Wygląda na to, że nie jesteś już w trybie próbnym, więc nie ma nic do "
+"anulowania :)"
+
+#: includes/class-freemius.php:22030
+msgid ""
+"Seems like we are having some temporary issue with your trial cancellation. "
+"Please try again in few minutes."
+msgstr ""
+"Wygląda na to, że mamy tymczasowy problem z anulowaniem Twojej "
+"wersji próbnej. Spróbuj ponownie za kilka minut."
+
+#: includes/class-freemius.php:22049
+msgid "Your %s free trial was successfully cancelled."
+msgstr "Twoja bezpłatna wersja próbna %s została pomyślnie anulowana."
+
+#: includes/class-freemius.php:22402
+msgid "Seems like you got the latest release."
+msgstr "Wygląda na to, że masz najnowszą wersję."
+
+#: includes/class-freemius.php:22403
+msgid "You are all good!"
+msgstr "Wszystko jest w porządku!"
+
+#: includes/class-freemius.php:22385
+msgid "Version %s was released."
+msgstr "Wersja %s została wydana."
+
+#: includes/class-freemius.php:22385
+msgid "Please download %s."
+msgstr "Proszę pobierz %s."
+
+#: includes/class-freemius.php:22392
+msgid "the latest %s version here"
+msgstr "najnowszą wersję %s tutaj"
+
+#: includes/class-freemius.php:22397
+msgid "New"
+msgstr "Nowy"
+
+#: includes/class-freemius.php:22806
+msgid ""
+"Verification mail was just sent to %s. If you can't find it after 5 min, "
+"please check your spam box."
+msgstr ""
+"E-mail weryfikacyjny został właśnie wysłany do %s. Jeśli nie możesz go znaleźć po 5 "
+"minutach, sprawdź folder spam."
+
+#: includes/class-freemius.php:22946
+msgid "Site successfully opted in."
+msgstr "Strona pomyślnie zarejestrowana."
+
+#: includes/class-freemius.php22947, includes/class-freemius.php:24022
+msgid "Awesome"
+msgstr "Fantastyczne"
+
+#: includes/class-freemius.php:22973
+msgid "Diagnostic data will no longer be sent from %s to %s."
+msgstr "Dane diagnostyczne nie będą już wysyłane z %s do %s."
+
+#: includes/class-freemius.php:22963
+msgid ""
+"Sharing diagnostic data with %s helps to provide functionality that's more "
+"relevant to your website, avoid WordPress or PHP version incompatibilities "
+"that can break your website, and recognize which languages & regions the "
+"plugin should be translated and tailored to."
+msgstr ""
+"Udostępnianie danych diagnostycznych z %s pomaga zapewnić funkcjonalność, która "
+"jest bardziej istotna dla Twojej strony, uniknąć niezgodności wersji WordPress lub PHP, "
+"które mogą uszkodzić Twoją stronę, oraz rozpoznać, na jakie języki i regiony wtyczka "
+"powinna być tłumaczona i dostosowana."
+
+#: includes/class-freemius.php:22964
+msgid "Thank you!"
+msgstr "Dziękujemy!"
+
+#: includes/class-freemius.php:23133
+msgid ""
+"A confirmation email was just sent to %s. You must confirm the update "
+"within the next 4 hours. If you cannot find the email, please check your "
+"spam folder."
+msgstr ""
+"E-mail potwierdzający został właśnie wysłany do %s. Musisz potwierdzić aktualizację "
+"w ciągu następnych 4 godzin. Jeśli nie możesz znaleźć e-maila, sprawdź folder "
+"spam."
+
+#: includes/class-freemius.php:23131
+msgid ""
+"A confirmation email was just sent to %s. The email owner must confirm the "
+"update within the next 4 hours."
+msgstr ""
+"E-mail potwierdzający został właśnie wysłany do %s. Właściciel e-maila musi potwierdzić "
+"aktualizację w ciągu następnych 4 godzin."
+
+#: includes/class-freemius.php:23145
+msgid ""
+"Thanks for confirming the ownership change. An email was just sent to %s "
+"for final approval."
+msgstr ""
+"Dzięki za potwierdzenie zmiany właściciela. E-mail został właśnie wysłany do %s "
+"dla ostatecznej akceptacji."
+
+#: includes/class-freemius.php:23151
+msgid "%s is the new owner of the account."
+msgstr "%s jest nowym właścicielem konta."
+
+#: includes/class-freemius.php:23175
+msgid "Your name was successfully updated."
+msgstr "Twoje imię zostało pomyślnie zaktualizowane."
+
+#: includes/class-freemius.php:23170
+msgid "Please provide your full name."
+msgstr "Podaj swoje pełne imię i nazwisko."
+
+#: includes/class-freemius.php:23240
+#. translators: %s: User's account property (e.g. email address, name)
+msgid "You have successfully updated your %s."
+msgstr "Pomyślnie zaktualizowałeś %s."
+
+#: includes/class-freemius.php:23304
+msgid ""
+"Is this your client's site? %s if you wish to hide sensitive info like your "
+"email, license key, prices, billing address & invoices from the WP Admin."
+msgstr ""
+"Czy to jest strona Twojego klienta? %s jeśli chcesz ukryć wrażliwe informacje, takie jak "
+"Twój e-mail, klucz licencji, ceny, adres rozliczeniowy i faktury z WP Admin."
+
+#: includes/class-freemius.php:23307
+msgid "Click here"
+msgstr "Kliknij tutaj"
+
+#: includes/class-freemius.php:23344
+msgid "Bundle"
+msgstr "Pakiet"
+
+#: includes/class-freemius.php:23417
+msgid ""
+"Just letting you know that the add-ons information of %s is being pulled "
+"from an external server."
+msgstr ""
+"Tylko informuję, że informacje o dodatkach %s są pobierane z serwera zewnętrznego."
+
+#: includes/class-freemius.php:24062
+msgid ""
+"How do you like %s so far? Test all our %s premium features with a %d-day "
+"free trial."
+msgstr ""
+"Jak podoba Ci się %s do tej pory? Przetestuj wszystkie nasze funkcje premium %s z "
+"%d-dniową bezpłatną wersją próbną."
+
+#: includes/class-freemius.php:24070
+msgid "No commitment for %s days - cancel anytime!"
+msgstr "Bez zobowiązań na %s dni - anuluj w dowolnym momencie!"
+
+#: includes/class-freemius.php:24071
+msgid "No credit card required"
+msgstr "Nie wymagana karta kredytowa"
+
+#: includes/class-freemius.php:24157
+msgid ""
+"Hey there, did you know that %s has an affiliate program? If you like the "
+"%s you can become our ambassador and earn some cash!"
+msgstr ""
+"Cześć, czy wiesz, że %s ma program afiliacyjny? Jeśli podoba Ci się "
+"%s, możesz zostać naszym ambasadorem i zarabiać!"
+
+#: includes/class-freemius.php:24166
+msgid "Learn more"
+msgstr "Dowiedz się więcej"
+
+#: includes/class-freemius.php24352, templates/account.php569,
+#: templates/account.php721, templates/connect.php211,
+#: templates/connect.php442, includes/managers/class-fs-clone-manager.php1305,
+#: templates/forms/license-activation.php27,
+#: templates/account/partials/addon.php:326
+msgid "Activate License"
+msgstr "Aktywuj licencję"
+
+#: includes/class-freemius.php24353, templates/account.php663,
+#: templates/account.php720, templates/account/partials/addon.php327,
+#: templates/account/partials/site.php:273
+msgid "Change License"
+msgstr "Zmień licencję"
+
+#: includes/class-freemius.php24468, includes/class-freemius.php24462,
+#: templates/account/partials/site.php49,
+#: templates/account/partials/site.php:170
+msgid "Opt In"
+msgstr "Zgódź się"
+
+#: includes/class-freemius.php24460, templates/account/partials/site.php:170
+msgid "Opt Out"
+msgstr "Wypisz się"
+
+#: includes/class-freemius.php:24742
+msgid "Please follow these steps to complete the upgrade"
+msgstr "Wykonaj te kroki, aby zakończyć ulepszenie"
+
+#: includes/class-freemius.php:24746
+#. translators: %s: Plan title
+msgid "Download the latest %s version"
+msgstr "Pobierz najnowszą wersję %s"
+
+#: includes/class-freemius.php:24750
+msgid "Upload and activate the downloaded version"
+msgstr "Prześlij i aktywuj pobraną wersję"
+
+#: includes/class-freemius.php:24752
+msgid "How to upload and activate?"
+msgstr "Jak przesłać i aktywować?"
+
+#: includes/class-freemius.php:24722
+msgid ""
+" The paid version of %1$s is already installed. Please navigate to the %2$s "
+"to activate it and start benefiting from the %3$s features."
+msgstr ""
+" Płatna wersja %1$s jest już zainstalowana. Przejdź do %2$s, "
+"aby ją aktywować i zacząć korzystać z funkcji %3$s."
+
+#: includes/class-freemius.php:24728
+msgid "Themes page"
+msgstr "Strona motywów"
+
+#: includes/class-freemius.php:24729
+msgid "Plugins page"
+msgstr "Strona wtyczek"
+
+#: includes/class-freemius.php:24704
+msgid ""
+" The paid version of %1$s is already installed. Please activate it to start "
+"benefiting from the %2$s features. %3$s"
+msgstr ""
+" Płatna wersja %1$s jest już zainstalowana. Aktywuj ją, aby zacząć "
+"korzystać z funkcji %2$s. %3$s"
+
+#: includes/class-freemius.php:24714
+msgid "Activate %s features"
+msgstr "Aktywuj funkcje %s"
+
+#: includes/class-freemius.php:24787
+msgid "Your plan was successfully upgraded."
+msgstr "Twój plan został pomyślnie ulepszony."
+
+#: includes/class-freemius.php:24788
+msgid "Your plan was successfully activated."
+msgstr "Twój plan został pomyślnie aktywowany."
+
+#: includes/class-freemius.php:24897
+msgid ""
+"%sClick here%s to choose the sites where you'd like to activate the license "
+"on."
+msgstr "%sKliknij tutaj%s, aby wybrać strony, na których chcesz aktywować licencję."
+
+#: includes/class-freemius.php:25066
+msgid "Auto installation only works for opted-in users."
+msgstr "Automatyczna instalacja działa tylko dla użytkowników, którzy wyrazili zgodę."
+
+#: includes/class-freemius.php25076, includes/class-freemius.php25109,
+#: includes/class-fs-plugin-updater.php1307,
+#: includes/class-fs-plugin-updater.php:1321
+msgid "Invalid module ID."
+msgstr "Nieprawidłowe ID modułu."
+
+#: includes/class-freemius.php25117, includes/class-fs-plugin-updater.php:1342
+msgid "Premium add-on version already installed."
+msgstr "Wersja premium dodatku jest już zainstalowana."
+
+#: includes/class-freemius.php25085, includes/class-fs-plugin-updater.php:1343
+msgid "Premium version already active."
+msgstr "Wersja premium jest już aktywna."
+
+#: includes/class-freemius.php:25092
+msgid "You do not have a valid license to access the premium version."
+msgstr "Nie masz ważnej licencji, aby uzyskać dostęp do wersji premium."
+
+#: includes/class-freemius.php:25099
+msgid ""
+"Plugin is a \"Serviceware\" which means it does not have a premium code "
+"version."
+msgstr ""
+"Wtyczka jest \"Serviceware\", co oznacza, że nie ma wersji kodu premium."
+
+#: includes/class-freemius.php:25477
+msgid "View paid features"
+msgstr "Wyświetl płatne funkcje"
+
+#: includes/class-freemius.php:25792
+msgid "Thank you so much for using our products!"
+msgstr "Dziękujemy bardzo za używanie naszych produktów!"
+
+#: includes/class-freemius.php:25793
+msgid ""
+"You've already opted-in to our usage-tracking, which helps us keep "
+"improving them."
+msgstr ""
+"Już wyraziłeś zgodę na śledzenie użytkowania, co pomaga nam stale "
+"ulepszać je."
+
+#: includes/class-freemius.php:25812
+msgid "%s and its add-ons"
+msgstr "%s i jego dodatki"
+
+#: includes/class-freemius.php:25821
+msgid "Products"
+msgstr "Produkty"
+
+#: includes/class-freemius.php:25781
+msgid "Thank you so much for using %s and its add-ons!"
+msgstr "Dziękujemy bardzo za używanie %s i jego dodatków!"
+
+#: includes/class-freemius.php:25782
+msgid "Thank you so much for using %s!"
+msgstr "Dziękujemy bardzo za używanie %s!"
+
+#: includes/class-freemius.php:25788
+msgid ""
+"You've already opted-in to our usage-tracking, which helps us keep "
+"improving the %s."
+msgstr ""
+"Już wyraziłeś zgodę na nasze śledzenie użytkowania, które pomaga nam stale "
+"ulepszać %s."
+
+#: includes/class-freemius.php25828, templates/connect.php:312
+msgid "Yes"
+msgstr "Tak"
+
+#: includes/class-freemius.php25829, templates/connect.php:313
+msgid "send me security & feature updates, educational content and offers."
+msgstr ""
+"wysyłaj mi aktualizacje bezpieczeństwa i funkcji, treści edukacyjne i "
+"oferty."
+
+#: includes/class-freemius.php25830, templates/connect.php:318
+msgid "No"
+msgstr "Nie"
+
+#: includes/class-freemius.php25832, templates/connect.php:320
+msgid ""
+"do %sNOT%s send me security & feature updates, educational content and "
+"offers."
+msgstr ""
+"%sNIE%s wysyłaj mi aktualizacje bezpieczeństwa i funkcji, treści edukacyjne i "
+"oferty."
+
+#: includes/class-freemius.php:25842
+msgid ""
+"Due to the new %sEU General Data Protection Regulation (GDPR)%s compliance "
+"requirements it is required that you provide your explicit consent, again, "
+"confirming that you are onboard :-)"
+msgstr ""
+"Ze względu na nowe wymagania zgodności z %sOgólnym rozporządzeniem o ochronie danych (RODO)%s "
+"wymagane jest, abyś ponownie wyraził zgodę, potwierdzając, że jesteś z nami :-)"
+
+#: includes/class-freemius.php25844, templates/connect.php:327
+msgid ""
+"Please let us know if you'd like us to contact you for security & feature "
+"updates, educational content, and occasional offers:"
+msgstr ""
+"Daj nam znać, czy chcesz, abyśmy kontaktowali się z Tobą w sprawie aktualizacji "
+"bezpieczeństwa i funkcji, treści edukacyjnych i okazjonalnych ofert:"
+
+#: includes/class-freemius.php:26134
+msgid "License key is empty."
+msgstr "Klucz licencji jest pusty."
+
+#: includes/class-fs-plugin-updater.php247,
+#: templates/forms/premium-versions-upgrade-handler.php:57
+msgid "Renew license"
+msgstr "Odnów licencję"
+
+#: includes/class-fs-plugin-updater.php252,
+#: templates/forms/premium-versions-upgrade-handler.php:58
+msgid "Buy license"
+msgstr "Kup licencję"
+
+#: includes/class-fs-plugin-updater.php405,
+#: includes/class-fs-plugin-updater.php:372
+msgid "There is a %s of %s available."
+msgstr "Dostępna jest %s %s."
+
+#: includes/class-fs-plugin-updater.php410,
+#: includes/class-fs-plugin-updater.php:374
+msgid "new Beta version"
+msgstr "nowa wersja Beta"
+
+#: includes/class-fs-plugin-updater.php411,
+#: includes/class-fs-plugin-updater.php:375
+msgid "new version"
+msgstr "nowa wersja"
+
+#: includes/class-fs-plugin-updater.php:434
+msgid "Important Upgrade Notice:"
+msgstr "Ważna uwaga dotycząca aktualizacji:"
+
+#: includes/class-fs-plugin-updater.php:1372
+msgid "Installing plugin: %s"
+msgstr "Instalowanie wtyczki: %s"
+
+#: includes/class-fs-plugin-updater.php:1413
+msgid "Unable to connect to the filesystem. Please confirm your credentials."
+msgstr ""
+"Nie można połączyć się z systemem plików. Potwierdź swoje dane uwierzytelniające."
+
+#: includes/class-fs-plugin-updater.php:1595
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+"Pakiet zdalnej wtyczki nie zawiera folderu z żądanym slugiem i zmiana nazwy "
+"nie zadziałała."
+
+#: includes/fs-plugin-info-dialog.php:542
+msgid "Purchase More"
+msgstr "Kup więcej"
+
+#: includes/fs-plugin-info-dialog.php:547
+#. translators: %s: N-days trial
+msgid "Start my free %s"
+msgstr "Rozpocznij mój bezpłatny %s"
+
+#: includes/fs-plugin-info-dialog.php:755
+msgid "Install Free Version Now"
+msgstr "Zainstaluj bezpłatną wersję teraz"
+
+#: includes/fs-plugin-info-dialog.php756, templates/add-ons.php323,
+#: templates/auto-installation.php111,
+#: templates/account/partials/addon.php423,
+#: templates/account/partials/addon.php:370
+msgid "Install Now"
+msgstr "Zainstaluj teraz"
+
+#: includes/fs-plugin-info-dialog.php:745
+msgid "Install Free Version Update Now"
+msgstr "Zainstaluj aktualizację bezpłatnej wersji teraz"
+
+#: includes/fs-plugin-info-dialog.php746, templates/account.php:652
+msgid "Install Update Now"
+msgstr "Zainstaluj aktualizację teraz"
+
+#: includes/fs-plugin-info-dialog.php788, templates/add-ons.php329,
+#: templates/account/partials/addon.php417,
+#: templates/account/partials/addon.php:361
+msgid "Activate this add-on"
+msgstr "Aktywuj ten dodatek"
+
+#: includes/fs-plugin-info-dialog.php790, templates/connect.php:439
+msgid "Activate Free Version"
+msgstr "Aktywuj bezpłatną wersję"
+
+#: includes/fs-plugin-info-dialog.php791, templates/account.php134,
+#: templates/add-ons.php330, templates/account/partials/addon.php:53
+msgid "Activate"
+msgstr "Aktywuj"
+
+#: includes/fs-plugin-info-dialog.php1002,
+#: templates/plugin-info/description.php:55
+msgid "Screenshots"
+msgstr "Zrzuty ekranu"
+
+#: includes/fs-plugin-info-dialog.php:1030
+msgid "Plugin Install"
+msgstr "Instalacja wtyczki"
+
+#: includes/fs-plugin-info-dialog.php:1140
+msgid "Lifetime"
+msgstr "Dożywotni"
+
+#: includes/fs-plugin-info-dialog.php:1164
+msgid "Single Site License"
+msgstr "Licencja na jedną stronę"
+
+#: includes/fs-plugin-info-dialog.php:1166
+msgid "Unlimited Licenses"
+msgstr "Nieograniczone licencje"
+
+#: includes/fs-plugin-info-dialog.php:1168
+msgid "Up to %s Sites"
+msgstr "Do %s stron"
+
+#: includes/fs-plugin-info-dialog.php:1287
+#. translators: %s: Discount (e.g. discount of $5 or 10%)
+msgid "Save %s"
+msgstr "Oszczędź %s"
+
+#: includes/fs-plugin-info-dialog.php:1297
+msgid "No commitment for %s - cancel anytime"
+msgstr "Bez zobowiązań na %s - anuluj w dowolnym momencie"
+
+#: includes/fs-plugin-info-dialog.php:1300
+msgid "After your free %s, pay as little as %s"
+msgstr "Po bezpłatnym %s zapłać tylko %s"
+
+#: includes/fs-plugin-info-dialog.php:1311
+msgid "Details"
+msgstr "Szczegóły"
+
+#: includes/fs-plugin-info-dialog.php:1329
+msgid "Last Updated"
+msgstr "Ostatnia aktualizacja"
+
+#: includes/fs-plugin-info-dialog.php:1343
+msgid "Requires WordPress Version"
+msgstr "Wymaga wersji WordPress"
+
+#: includes/fs-plugin-info-dialog.php1346,
+#: includes/fs-plugin-info-dialog.php:1366
+#. translators: %s: Version number.
+msgid "%s or higher"
+msgstr "%s lub wyższa"
+
+#: includes/fs-plugin-info-dialog.php:1354
+msgid "Compatible up to"
+msgstr "Kompatybilny do"
+
+#: includes/fs-plugin-info-dialog.php:1362
+msgid "Requires PHP Version"
+msgstr "Wymaga wersji PHP"
+
+#: includes/fs-plugin-info-dialog.php:1375
+msgid "Downloaded"
+msgstr "Pobrano"
+
+#: includes/fs-plugin-info-dialog.php:1379
+#. translators: %s: 1 or One (Number of times downloaded)
+msgid "%s time"
+msgstr "%s raz"
+
+#: includes/fs-plugin-info-dialog.php:1381
+#. translators: %s: Number of times downloaded
+msgid "%s times"
+msgstr "%s razy"
+
+#: includes/fs-plugin-info-dialog.php:1392
+msgid "WordPress.org Plugin Page"
+msgstr "Strona wtyczki na WordPress.org"
+
+#: includes/fs-plugin-info-dialog.php:1401
+msgid "Plugin Homepage"
+msgstr "Strona główna wtyczki"
+
+#: includes/fs-plugin-info-dialog.php1410,
+#: includes/fs-plugin-info-dialog.php:1494
+msgid "Donate to this plugin"
+msgstr "Przekaż darowiznę na tę wtyczkę"
+
+#: includes/fs-plugin-info-dialog.php:1417
+msgid "Average Rating"
+msgstr "Średnia ocena"
+
+#: includes/fs-plugin-info-dialog.php:1424
+msgid "based on %s"
+msgstr "na podstawie %s"
+
+#: includes/fs-plugin-info-dialog.php:1428
+#. translators: %s: 1 or One
+msgid "%s rating"
+msgstr "%s ocena"
+
+#: includes/fs-plugin-info-dialog.php:1430
+#. translators: %s: Number larger than 1
+msgid "%s ratings"
+msgstr "%s ocen"
+
+#: includes/fs-plugin-info-dialog.php:1445
+#. translators: %s: 1 or One
+msgid "%s star"
+msgstr "%s gwiazdka"
+
+#: includes/fs-plugin-info-dialog.php:1447
+#. translators: %s: Number larger than 1
+msgid "%s stars"
+msgstr "%s gwiazdek"
+
+#: includes/fs-plugin-info-dialog.php:1459
+#. translators: %s: # of stars (e.g. 5 stars)
+msgid "Click to see reviews that provided a rating of %s"
+msgstr "Kliknij, aby zobaczyć recenzje, które dały ocenę %s"
+
+#: includes/fs-plugin-info-dialog.php:1472
+msgid "Contributors"
+msgstr "Współautorzy"
+
+#: includes/fs-plugin-info-dialog.php:1513
+msgid "This plugin requires a newer version of PHP."
+msgstr "Ta wtyczka wymaga nowszej wersji PHP."
+
+#: includes/fs-plugin-info-dialog.php:1522
+#. translators: %s: URL to Update PHP page.
+msgid ""
+"<a href=\"%s\" target=\"_blank\">Click here to learn more about updating "
+"PHP</a>."
+msgstr ""
+"<a href=\"%s\" target=\"_blank\">Kliknij tutaj, aby dowiedzieć się więcej o aktualizacji "
+"PHP</a>."
+
+#: includes/fs-plugin-info-dialog.php1538,
+#: includes/fs-plugin-info-dialog.php:1536
+msgid "Warning"
+msgstr "Ostrzeżenie"
+
+#: includes/fs-plugin-info-dialog.php:1538
+msgid ""
+"This plugin has not been marked as compatible with your version of "
+"WordPress."
+msgstr ""
+"Ta wtyczka nie została oznaczona jako kompatybilna z Twoją wersją "
+"WordPress."
+
+#: includes/fs-plugin-info-dialog.php:1536
+msgid "This plugin has not been tested with your current version of WordPress."
+msgstr "Ta wtyczka nie została przetestowana z Twoją obecną wersją WordPress."
+
+#: includes/fs-plugin-info-dialog.php:1557
+msgid "Paid add-on must be deployed to Freemius."
+msgstr "Płatny dodatek musi zostać wdrożony do Freemius."
+
+#: includes/fs-plugin-info-dialog.php:1558
+msgid "Add-on must be deployed to WordPress.org or Freemius."
+msgstr "Dodatek musi zostać wdrożony do WordPress.org lub Freemius."
+
+#: includes/fs-plugin-info-dialog.php:1587
+msgid "Latest Version Installed"
+msgstr "Zainstalowano najnowszą wersję"
+
+#: includes/fs-plugin-info-dialog.php:1588
+msgid "Latest Free Version Installed"
+msgstr "Zainstalowano najnowszą bezpłatną wersję"
+
+#: includes/fs-plugin-info-dialog.php:1579
+msgid "Newer Version (%s) Installed"
+msgstr "Zainstalowano nowszą wersję (%s)"
+
+#: includes/fs-plugin-info-dialog.php:1580
+msgid "Newer Free Version (%s) Installed"
+msgstr "Zainstalowano nowszą bezpłatną wersję (%s)"
+
+#: templates/account.php111, templates/forms/subscription-cancellation.php102,
+#: templates/account/partials/addon.php31,
+#: templates/account/partials/site.php:313
+msgid "Downgrading your plan"
+msgstr "Obniżanie Twojego planu"
+
+#: templates/account.php112, templates/forms/subscription-cancellation.php103,
+#: templates/account/partials/addon.php32,
+#: templates/account/partials/site.php:314
+msgid "Cancelling the subscription"
+msgstr "Anulowanie subskrypcji"
+
+#: templates/account.php114, templates/forms/subscription-cancellation.php105,
+#: templates/account/partials/addon.php34,
+#: templates/account/partials/site.php:316
+#. translators: %1$s: Either 'Downgrading your plan' or 'Cancelling the
+#. subscription'
+msgid ""
+"%1$s will immediately stop all future recurring payments and your %2$s plan "
+"license will expire in %3$s."
+msgstr ""
+"%1$s natychmiast zatrzyma wszystkie przyszłe płatności cykliczne, a licencja planu "
+"%2$s wygaśnie za %3$s."
+
+#: templates/account.php115, templates/forms/subscription-cancellation.php106,
+#: templates/account/partials/addon.php35,
+#: templates/account/partials/site.php:317
+msgid ""
+"Please note that we will not be able to grandfather outdated pricing for "
+"renewals/new subscriptions after a cancellation. If you choose to renew the "
+"subscription manually in the future, after a price increase, which "
+"typically occurs once a year, you will be charged the updated price."
+msgstr ""
+"Pamiętaj, że nie będziemy w stanie zachować przestarzałych cen dla "
+"odnowień/nowych subskrypcji po anulowaniu. Jeśli zdecydujesz się ręcznie odnowić "
+"subskrypcję w przyszłości, po podwyżce cen, która "
+"zazwyczaj występuje raz w roku, zostaniesz obciążony zaktualizowaną ceną."
+
+#: templates/account.php116, templates/forms/subscription-cancellation.php112,
+#: templates/account/partials/addon.php:36
+msgid ""
+"Cancelling the trial will immediately block access to all premium features. "
+"Are you sure?"
+msgstr ""
+"Anulowanie wersji próbnej natychmiast zablokuje dostęp do wszystkich funkcji premium. "
+"Czy na pewno?"
+
+#: templates/account.php117, templates/forms/subscription-cancellation.php107,
+#: templates/account/partials/addon.php37,
+#: templates/account/partials/site.php:318
+msgid ""
+"You can still enjoy all %s features but you will not have access to %s "
+"security & feature updates, nor support."
+msgstr ""
+"Nadal możesz korzystać ze wszystkich funkcji %s, ale nie będziesz mieć dostępu do aktualizacji "
+"bezpieczeństwa i funkcji %s, ani do wsparcia."
+
+#: templates/account.php118, templates/forms/subscription-cancellation.php108,
+#: templates/account/partials/addon.php38,
+#: templates/account/partials/site.php:319
+msgid ""
+"Once your license expires you can still use the Free version but you will "
+"NOT have access to the %s features."
+msgstr ""
+"Gdy Twoja licencja wygaśnie, nadal możesz korzystać z bezpłatnej wersji, ale NIE będziesz "
+"miał dostępu do funkcji %s."
+
+#: templates/account.php120,
+#: templates/account/partials/activate-license-button.php31,
+#: templates/account/partials/addon.php:40
+#. translators: %s: Plan title (e.g. "Professional")
+msgid "Activate %s Plan"
+msgstr "Aktywuj plan %s"
+
+#: templates/account.php123, templates/account/partials/addon.php43,
+#: templates/account/partials/site.php:293
+#. translators: %s: Time period (e.g. Auto renews in "2 months")
+msgid "Auto renews in %s"
+msgstr "Automatycznie odnowi się za %s"
+
+#: templates/account.php125, templates/account/partials/addon.php45,
+#: templates/account/partials/site.php:295
+#. translators: %s: Time period (e.g. Expires in "2 months")
+msgid "Expires in %s"
+msgstr "Wygasa za %s"
+
+#: templates/account.php127, templates/account/partials/addon.php:46
+msgid "Cancel Trial"
+msgstr "Anuluj wersję próbną"
+
+#: templates/account.php128, templates/account/partials/addon.php:47
+msgid "Change Plan"
+msgstr "Zmień plan"
+
+#: templates/account.php133, templates/add-ons.php246,
+#: templates/plugin-info/features.php71,
+#: templates/account/partials/addon.php52,
+#: templates/account/partials/site.php:33
+msgid "Free"
+msgstr "Darmowy"
+
+#: templates/account.php:136
+msgid "Bundle Plan"
+msgstr "Plan pakietowy"
+
+#: templates/account.php:268
+msgid "Free Trial"
+msgstr "Bezpłatna wersja próbna"
+
+#: templates/account.php:279
+msgid "Account Details"
+msgstr "Szczegóły konta"
+
+#: templates/account.php:288
+msgid "Stop Debug"
+msgstr "Zatrzymaj debugowanie"
+
+#: templates/account.php286, templates/forms/data-debug-mode.php:33
+msgid "Start Debug"
+msgstr "Rozpocznij debugowanie"
+
+#: templates/account.php:295
+msgid "Billing & Invoices"
+msgstr "Faktury i płatności"
+
+#: templates/account.php318, templates/account/partials/addon.php236,
+#: templates/account/partials/deactivate-license-button.php:35
+msgid "Deactivate License"
+msgstr "Deaktywuj licencję"
+
+#: templates/account.php341, templates/forms/subscription-cancellation.php:131
+msgid "Are you sure you want to proceed?"
+msgstr "Czy na pewno chcesz kontynuować?"
+
+#: templates/account.php341, templates/account/partials/addon.php:260
+msgid "Cancel Subscription"
+msgstr "Anuluj subskrypcję"
+
+#: templates/account.php385, templates/debug.php:665
+msgid "Name"
+msgstr "Imię"
+
+#: templates/account.php391, templates/debug.php:666
+msgid "Email"
+msgstr "E-mail"
+
+#: templates/account.php398, templates/debug.php490, templates/debug.php:720
+msgid "User ID"
+msgstr "ID użytkownika"
+
+#: templates/account.php416, templates/account.php734,
+#: templates/account.php785, templates/debug.php340, templates/debug.php484,
+#: templates/debug.php600, templates/debug.php664, templates/debug.php718,
+#: templates/debug.php801, templates/account/payments.php35,
+#: templates/debug/logger.php:21
+msgid "ID"
+msgstr "ID"
+
+#: templates/account.php:423
+msgid "Site ID"
+msgstr "ID strony"
+
+#: templates/account.php:426
+msgid "No ID"
+msgstr "Brak ID"
+
+#: templates/account.php431, templates/debug.php347, templates/debug.php493,
+#: templates/debug.php604, templates/debug.php668,
+#: templates/account/partials/site.php:228
+msgid "Public Key"
+msgstr "Klucz publiczny"
+
+#: templates/account.php437, templates/debug.php494, templates/debug.php605,
+#: templates/debug.php669, templates/account/partials/site.php:241
+msgid "Secret Key"
+msgstr "Klucz tajny"
+
+#: templates/account.php494, templates/debug.php726,
+#: templates/account/partials/site.php:262
+msgid "License Key"
+msgstr "Klucz licencji"
+
+#: templates/account.php467, templates/account/partials/site.php122,
+#: templates/account/partials/site.php:120
+msgid "Trial"
+msgstr "Wersja próbna"
+
+#: templates/account.php:525
+msgid "Join the Beta program"
+msgstr "Dołącz do programu Beta"
+
+#: templates/account.php:531
+msgid "not verified"
+msgstr "niezweryfikowany"
+
+#: templates/account.php:600
+msgid "Free version"
+msgstr "Wersja bezpłatna"
+
+#: templates/account.php:598
+msgid "Premium version"
+msgstr "Wersja premium"
+
+#: templates/account.php540, templates/account/partials/addon.php:195
+msgid "Expired"
+msgstr "Wygasła"
+
+#: templates/account.php:612
+msgid "Verify Email"
+msgstr "Zweryfikuj e-mail"
+
+#: templates/account.php689, templates/forms/user-change.php:27
+msgid "Change User"
+msgstr "Zmień użytkownika"
+
+#: templates/account.php:676
+msgid "What is your %s?"
+msgstr "Jakie jest Twoje %s?"
+
+#: templates/account.php:626
+msgid "Download %s Version"
+msgstr "Pobierz wersję %s"
+
+#: templates/account.php:642
+msgid "Download Paid Version"
+msgstr "Pobierz wersję płatną"
+
+#: templates/account.php:713
+msgid "Sites"
+msgstr "Strony"
+
+#: templates/account.php:726
+msgid "Search by address"
+msgstr "Szukaj według adresu"
+
+#: templates/account.php735, templates/debug.php:487
+msgid "Address"
+msgstr "Adres"
+
+#: templates/account.php:736
+msgid "License"
+msgstr "Licencja"
+
+#: templates/account.php:737
+msgid "Plan"
+msgstr "Plan"
+
+#: templates/account.php939, templates/forms/data-debug-mode.php31,
+#: templates/forms/deactivation/form.php358,
+#: templates/forms/deactivation/form.php:389
+msgid "Processing"
+msgstr "Przetwarzanie"
+
+#: templates/account.php:942
+msgid "Get updates for bleeding edge Beta versions of %s."
+msgstr "Otrzymuj aktualizacje dla najnowszych wersji Beta %s."
+
+#: templates/account.php:1000
+msgid "Cancelling %s"
+msgstr "Anulowanie %s"
+
+#: templates/account.php1000, templates/account.php1017,
+#: templates/forms/subscription-cancellation.php27,
+#: templates/forms/deactivation/form.php:178
+msgid "trial"
+msgstr "wersja próbna"
+
+#: templates/account.php1015, templates/forms/deactivation/form.php:195
+msgid "Cancelling %s..."
+msgstr "Anulowanie %s..."
+
+#: templates/account.php1018, templates/forms/subscription-cancellation.php28,
+#: templates/forms/deactivation/form.php:179
+msgid "subscription"
+msgstr "subskrypcja"
+
+#: templates/account.php:1032
+msgid ""
+"Deactivating your license will block all premium features, but will enable "
+"activating the license on another site. Are you sure you want to proceed?"
+msgstr ""
+"Deaktywacja Twojej licencji zablokuje wszystkie funkcje premium, ale umożliwi "
+"aktywację licencji na innej stronie. Czy na pewno chcesz kontynuować?"
+
+#: templates/account.php:1106
+msgid "Disabling white-label mode"
+msgstr "Wyłączanie trybu white-label"
+
+#: templates/account.php:1107
+msgid "Enabling white-label mode"
+msgstr "Włączanie trybu white-label"
+
+#: templates/add-ons.php:38
+msgid "View details"
+msgstr "Wyświetl szczegóły"
+
+#: templates/add-ons.php:48
+msgid "Add Ons for %s"
+msgstr "Dodatki dla %s"
+
+#: templates/add-ons.php:58
+msgid ""
+"We couldn't load the add-ons list. It's probably an issue on our side, "
+"please try to come back in few minutes."
+msgstr ""
+"Nie udało się załadować listy dodatków. Prawdopodobnie jest to problem po naszej stronie, "
+"spróbuj wrócić za kilka minut."
+
+#: templates/auto-installation.php:45
+#. translators: %s: Number of seconds
+msgid "%s sec"
+msgstr "%s s"
+
+#: templates/auto-installation.php:83
+msgid "Automatic Installation"
+msgstr "Automatyczna instalacja"
+
+#: templates/auto-installation.php:93
+msgid ""
+"An automated download and installation of %s (paid version) from %s will "
+"start in %s. If you would like to do it manually - click the cancellation "
+"button now."
+msgstr ""
+"Automatyczne pobieranie i instalacja %s (wersja płatna) z %s "
+"rozpocznie się za %s. Jeśli chcesz to zrobić ręcznie - kliknij przycisk anulowania "
+"teraz."
+
+#: templates/auto-installation.php:104
+msgid ""
+"The installation process has started and may take a few minutes to "
+"complete. Please wait until it is done - do not refresh this page."
+msgstr ""
+"Proces instalacji został rozpoczęty i może zająć kilka minut. "
+"Poczekaj, aż zostanie zakończony - nie odświeżaj tej strony."
+
+#: templates/auto-installation.php:109
+msgid "Cancel Installation"
+msgstr "Anuluj instalację"
+
+#: templates/connect.php:185
+#. translators: %1$s: plugin name (e.g., "Awesome Plugin"); %2$s: version
+#. (e.g., "1.2.3")
+msgid "Thank you for updating to %1$s v%2$s!"
+msgstr "Dziękujemy za aktualizację do %1$s v%2$s!"
+
+#: templates/connect.php:177
+msgid "Never miss an important update"
+msgstr "Nigdy nie przegap ważnej aktualizacji"
+
+#: templates/connect.php:195
+msgid "Allow & Continue"
+msgstr "Zezwól i kontynuuj"
+
+#: templates/connect.php:235
+#. translators: %s: module type (plugin, theme, or add-on)
+msgid ""
+"We have introduced this opt-in so you never miss an important update and "
+"help us make the %s more compatible with your site and better at doing what "
+"you need it to."
+msgstr ""
+"Wprowadziliśmy tę opcję, aby nigdy nie przegapić ważnej aktualizacji i "
+"pomóc nam uczynić %s bardziej kompatybilnym z Twoją stroną i lepszym w tym, "
+"czego od niego potrzebujesz."
+
+#: templates/connect.php:237
+msgid ""
+"Opt in to get email notifications for security & feature updates, "
+"educational content, and occasional offers, and to share some basic "
+"WordPress environment info."
+msgstr ""
+"Zgódź się na otrzymywanie powiadomień e-mail o aktualizacjach bezpieczeństwa i funkcji, "
+"treściach edukacyjnych i okazjonalnych ofertach oraz na udostępnianie podstawowych "
+"informacji o środowisku WordPress."
+
+#: templates/connect.php:240
+msgid "If you skip this, that's okay! %1$s will still work just fine."
+msgstr "Jeśli pominiesz ten krok, to w porządku! %1$s nadal będzie działać bez problemów."
+
+#: templates/connect.php:226
+msgid ""
+"Opt in to get email notifications for security & feature updates, "
+"educational content, and occasional offers, and to share some basic "
+"WordPress environment info. This will help us make the %s more compatible "
+"with your site and better at doing what you need it to."
+msgstr ""
+"Wyraź zgodę na otrzymywanie powiadomień e-mail o aktualizacjach bezpieczeństwa i funkcji, "
+"treściach edukacyjnych i okazjonalnych ofertach oraz na udostępnianie podstawowych "
+"informacji o środowisku WordPress. Pomoże nam to uczynić %s bardziej kompatybilnym "
+"z Twoją stroną i lepszym w tym, czego od niego potrzebujesz."
+
+#: templates/connect.php:215
+msgid "Welcome to %s! To get started, please enter your license key:"
+msgstr "Witamy w %s! Aby rozpocząć, wpisz swój klucz licencji:"
+
+#: templates/connect.php:199
+msgid "Re-send activation email"
+msgstr "Wyślij ponownie e-mail aktywacyjny"
+
+#: templates/connect.php:203
+msgid "Thanks %s!"
+msgstr "Dzięki %s!"
+
+#: templates/connect.php:204
+msgid ""
+"You should receive a confirmation email for %s to your mailbox at %s. "
+"Please make sure you click the button in that email to %s."
+msgstr ""
+"Powinieneś otrzymać e-mail potwierdzający dla %s do swojej skrzynki na %s. "
+"Upewnij się, że klikniesz przycisk w tym e-mailu, aby %s."
+
+#: templates/connect.php:270
+msgid "We're excited to introduce the Freemius network-level integration."
+msgstr "Jesteśmy zadowoleni, że możemy przedstawić integrację Freemius na poziomie sieci."
+
+#: templates/connect.php:284
+msgid ""
+"During the update process we detected %s site(s) in the network that are "
+"still pending your attention."
+msgstr ""
+"Podczas procesu aktualizacji wykryliśmy %s stron(y) w sieci, które "
+"wciąż wymagają Twojej uwagi."
+
+#: templates/connect.php:273
+msgid ""
+"During the update process we detected %d site(s) that are still pending "
+"license activation."
+msgstr ""
+"Podczas procesu aktualizacji wykryliśmy %d stron(y), które wciąż oczekują "
+"na aktywację licencji."
+
+#: templates/connect.php:275
+msgid ""
+"If you'd like to use the %s on those sites, please enter your license key "
+"below and click the activation button."
+msgstr ""
+"Jeśli chcesz używać %s na tych stronach, wpisz swój klucz licencji "
+"poniżej i kliknij przycisk aktywacji."
+
+#: templates/connect.php:277
+msgid "%s's paid features"
+msgstr "Płatne funkcje %s"
+
+#: templates/connect.php:282
+msgid ""
+"Alternatively, you can skip it for now and activate the license later, in "
+"your %s's network-level Account page."
+msgstr ""
+"Alternatywnie, możesz to pominąć na razie i aktywować licencję później na "
+"stronie konta %s na poziomie sieci."
+
+#: templates/connect.php293, templates/forms/data-debug-mode.php35,
+#: templates/forms/license-activation.php:42
+msgid "License key"
+msgstr "Klucz licencji"
+
+#: templates/connect.php296, templates/forms/license-activation.php:22
+msgid "Can't find your license key?"
+msgstr "Nie możesz znaleźć swojego klucza licencji?"
+
+#: templates/connect.php:340
+msgid ""
+"A user has not yet been associated with the license, which is necessary to "
+"prevent unauthorized activation. To assign the license to your user, you "
+"agree to share your WordPress user's full name and email address."
+msgstr ""
+"Użytkownik nie został jeszcze powiązany z licencją, co jest konieczne do "
+"zapobiegania nieautoryzowanej aktywacji. Aby przypisać licencję do swojego użytkownika, "
+"zgadzasz się na udostępnienie pełnego imienia i adresu e-mail użytkownika WordPress."
+
+#: templates/connect.php:365
+msgid "Delegate to Site Admins"
+msgstr "Deleguj do administratorów stron"
+
+#: templates/connect.php:365
+msgid ""
+"If you click it, this decision will be delegated to the sites "
+"administrators."
+msgstr ""
+"Jeśli klikniesz, ta decyzja zostanie delegowana do administratorów "
+"stron."
+
+#: templates/connect.php:394
+msgid "License issues?"
+msgstr "Problemy z licencją?"
+
+#: templates/connect.php:423
+msgid "This will allow %s to"
+msgstr "To pozwoli %s na"
+
+#: templates/connect.php:418
+msgid ""
+"For delivery of security & feature updates, and license management, %s "
+"needs to"
+msgstr ""
+"W celu dostarczania aktualizacji bezpieczeństwa i funkcji oraz zarządzania licencją, %s "
+"musi"
+
+#: templates/connect.php:441
+msgid "Have a license key?"
+msgstr "Masz klucz licencji?"
+
+#: templates/connect.php:438
+msgid "Don't have a license key?"
+msgstr "Nie masz klucza licencji?"
+
+#: templates/connect.php:449
+msgid "Freemius is our licensing and software updates engine"
+msgstr "Freemius to nasz silnik licencjonowania i aktualizacji oprogramowania"
+
+#: templates/connect.php:452
+msgid "Privacy Policy"
+msgstr "Polityka prywatności"
+
+#: templates/connect.php:457
+msgid "Terms of Service"
+msgstr "Warunki korzystania z usługi"
+
+#: templates/connect.php:455
+msgid "License Agreement"
+msgstr "Umowa licencyjna"
+
+#: templates/contact.php:63
+msgid "Contact"
+msgstr "Kontakt"
+
+#: templates/debug.php29, includes/managers/class-fs-debug-manager.php:26
+msgid "Freemius Debug"
+msgstr "Freemius Debug"
+
+#: templates/debug.php:29
+msgid "SDK"
+msgstr "SDK"
+
+#: templates/debug.php117, templates/debug.php352, templates/debug.php495,
+#: templates/debug.php:670
+msgid "Actions"
+msgstr "Akcje"
+
+#: templates/debug.php:127
+msgid "Are you sure you want to delete all Freemius data?"
+msgstr "Czy na pewno chcesz usunąć wszystkie dane Freemius?"
+
+#: templates/debug.php:127
+msgid "Delete All Accounts"
+msgstr "Usuń wszystkie konta"
+
+#: templates/debug.php:134
+msgid "Clear API Cache"
+msgstr "Wyczyść pamięć podręczną API"
+
+#: templates/debug.php:142
+msgid "Clear Updates Transients"
+msgstr "Wyczyść dane tymczasowe aktualizacji"
+
+#: templates/debug.php:151
+msgid "Reset Deactivation Snoozing"
+msgstr "Zresetuj odroczenie deaktywacji"
+
+#: templates/debug.php:159
+msgid "Sync Data From Server"
+msgstr "Synchronizuj dane z serwera"
+
+#: templates/debug.php:168
+msgid "Migrate Options to Network"
+msgstr "Migruj opcje do sieci"
+
+#: templates/debug.php:173
+msgid "Load DB Option"
+msgstr "Załaduj opcję bazy danych"
+
+#: templates/debug.php:176
+msgid "Set DB Option"
+msgstr "Ustaw opcję bazy danych"
+
+#: templates/debug.php:274
+msgid "Key"
+msgstr "Klucz"
+
+#: templates/debug.php:275
+msgid "Value"
+msgstr "Wartość"
+
+#: templates/debug.php:301
+msgid "SDK Path"
+msgstr "Ścieżka SDK"
+
+#: templates/debug.php302, templates/debug.php:346
+msgid "Module Path"
+msgstr "Ścieżka modułu"
+
+#: templates/debug.php:303
+msgid "Is Active"
+msgstr "Czy aktywny"
+
+#: templates/debug.php335, templates/debug/plugins-themes-sync.php:35
+msgid "Plugins"
+msgstr "Wtyczki"
+
+#: templates/debug.php335, templates/debug/plugins-themes-sync.php:56
+msgid "Themes"
+msgstr "Motywy"
+
+#: templates/debug.php341, templates/debug.php489, templates/debug.php602,
+#: templates/debug/scheduled-crons.php:91
+msgid "Slug"
+msgstr "Slug"
+
+#: templates/debug.php343, templates/debug.php:601
+msgid "Title"
+msgstr "Tytuł"
+
+#: templates/debug.php:345
+msgid "Freemius State"
+msgstr "Stan Freemius"
+
+#: templates/debug.php:349
+msgid "Network Blog"
+msgstr "Blog sieciowy"
+
+#: templates/debug.php:350
+msgid "Network User"
+msgstr "Użytkownik sieciowy"
+
+#: templates/debug.php:436
+msgid "Simulate Trial Promotion"
+msgstr "Symuluj promocję wersji próbnej"
+
+#: templates/debug.php:448
+msgid "Simulate Network Upgrade"
+msgstr "Symuluj aktualizację sieci"
+
+#: templates/debug.php:477
+#. translators: %s: 'plugin' or 'theme'
+msgid "%s Installs"
+msgstr "%s instalacji"
+
+#: templates/debug.php486, templates/account/partials/site.php:156
+msgid "Blog ID"
+msgstr "Blog ID"
+
+#: templates/debug.php:491
+msgid "License ID"
+msgstr "ID licencji"
+
+#: templates/debug.php:595
+msgid "Add Ons of module %s"
+msgstr "Dodatki modułu %s"
+
+#: templates/debug.php:659
+msgid "Users"
+msgstr "Użytkownicy"
+
+#: templates/debug.php:667
+msgid "Verified"
+msgstr "Zweryfikowano"
+
+#: templates/debug.php:713
+msgid "%s Licenses"
+msgstr "%s licencji"
+
+#: templates/debug.php:719
+msgid "Plugin ID"
+msgstr "ID pluginu"
+
+#: templates/debug.php:721
+msgid "Plan ID"
+msgstr "ID planu"
+
+#: templates/debug.php:722
+msgid "Quota"
+msgstr "Limit"
+
+#: templates/debug.php:723
+msgid "Activated"
+msgstr "Aktywowane"
+
+#: templates/debug.php:724
+msgid "Blocking"
+msgstr "Blokowanie"
+
+#: templates/debug.php725, templates/debug.php800,
+#: templates/debug/logger.php:22
+msgid "Type"
+msgstr "Typ"
+
+#: templates/debug.php:759
+msgid "Debug Log"
+msgstr "Log debugowania"
+
+#: templates/debug.php:763
+msgid "All Types"
+msgstr "Wszystkie typy"
+
+#: templates/debug.php:770
+msgid "All Requests"
+msgstr "Wszystkie żądania"
+
+#: templates/debug.php775, templates/debug.php804,
+#: templates/debug/logger.php:25
+msgid "File"
+msgstr "Plik"
+
+#: templates/debug.php776, templates/debug.php802,
+#: templates/debug/logger.php:23
+msgid "Function"
+msgstr "Funkcja"
+
+#: templates/debug.php:777
+msgid "Process ID"
+msgstr "ID procesu"
+
+#: templates/debug.php:778
+msgid "Logger"
+msgstr "Logger"
+
+#: templates/debug.php779, templates/debug.php803,
+#: templates/debug/logger.php:24
+msgid "Message"
+msgstr "Wiadomość"
+
+#: templates/debug.php:781
+msgid "Filter"
+msgstr "Filtr"
+
+#: templates/debug.php:789
+msgid "Download"
+msgstr "Pobierz"
+
+#: templates/debug.php805, templates/debug/logger.php:26
+msgid "Timestamp"
+msgstr "Znacznik czasu"
+
+#: templates/secure-https-header.php:28
+#. translators: %s: Page name
+msgid "Secure HTTPS %s page, running from an external domain"
+msgstr "Zabezpieczona strona HTTPS %s działająca z domeny zewnętrznej"
+
+#: includes/customizer/class-fs-customizer-support-section.php55,
+#: templates/plugin-info/features.php:42
+msgid "Support"
+msgstr "Wsparcie"
+
+#: includes/debug/debug-bar-start.php:41
+msgid "Freemius API"
+msgstr "Freemius API"
+
+#: includes/debug/debug-bar-start.php:42
+msgid "Requests"
+msgstr "Żądania"
+
+#: includes/managers/class-fs-clone-manager.php:849
+msgid "Invalid clone resolution action."
+msgstr "Nieprawidłowa akcja rozwiązywania klonu."
+
+#: includes/managers/class-fs-clone-manager.php:1034
+msgid "products"
+msgstr "produkty"
+
+#: includes/managers/class-fs-clone-manager.php:1221
+msgid ""
+"The products below have been placed into safe mode because we noticed that "
+"%2$s is an exact copy of %3$s:%1$s"
+msgstr ""
+"Poniższe produkty zostały umieszczone w trybie bezpiecznym, ponieważ zauważyliśmy, że "
+"%2$s jest dokładną kopią %3$s:%1$s"
+
+#: includes/managers/class-fs-clone-manager.php:1222
+msgid ""
+"The products below have been placed into safe mode because we noticed that "
+"%2$s is an exact copy of these sites:%3$s%1$s"
+msgstr ""
+"Poniższe produkty zostały umieszczone w trybie bezpiecznym, ponieważ zauważyliśmy, że "
+"%2$s jest dokładną kopią tych stron:%3$s%1$s"
+
+#: includes/managers/class-fs-clone-manager.php:1215
+msgid ""
+"%1$s has been placed into safe mode because we noticed that %2$s is an "
+"exact copy of %3$s."
+msgstr ""
+"%1$s został umieszczony w trybie bezpiecznym, ponieważ zauważyliśmy, że %2$s jest "
+"dokładną kopią %3$s."
+
+#: includes/managers/class-fs-clone-manager.php:1248
+msgid "the above-mentioned sites"
+msgstr "wymienione powyżej strony"
+
+#: includes/managers/class-fs-clone-manager.php:1261
+msgid "Is %2$s a duplicate of %4$s?"
+msgstr "Czy %2$s jest duplikatem %4$s?"
+
+#: includes/managers/class-fs-clone-manager.php:1262
+msgid ""
+"Yes, %2$s is a duplicate of %4$s for the purpose of testing, staging, or "
+"development."
+msgstr ""
+"Tak, %2$s jest duplikatem %4$s w celach testowania, przejściowego lub "
+"rozwoju."
+
+#: includes/managers/class-fs-clone-manager.php:1267
+msgid "Long-Term Duplicate"
+msgstr "Długoterminowy duplikat"
+
+#: includes/managers/class-fs-clone-manager.php:1272
+msgid "Duplicate Website"
+msgstr "Duplikat strony"
+
+#: includes/managers/class-fs-clone-manager.php:1278
+msgid "Is %2$s the new home of %4$s?"
+msgstr "Czy %2$s jest nowym domem %4$s?"
+
+#: includes/managers/class-fs-clone-manager.php:1280
+msgid ""
+"Yes, %%2$s is replacing %%4$s. I would like to migrate my %s from %%4$s to "
+"%%2$s."
+msgstr ""
+"Tak, %%2$s zastępuje %%4$s. Chcę migrować moją licencję z %%4$s do "
+"%%2$s."
+
+#: includes/managers/class-fs-clone-manager.php1281,
+#: templates/forms/subscription-cancellation.php:58
+msgid "license"
+msgstr "licencja"
+
+#: includes/managers/class-fs-clone-manager.php:1281
+msgid "data"
+msgstr "dane"
+
+#: includes/managers/class-fs-clone-manager.php:1287
+msgid "Migrate License"
+msgstr "Migruj licencję"
+
+#: includes/managers/class-fs-clone-manager.php:1288
+msgid "Migrate"
+msgstr "Migruj"
+
+#: includes/managers/class-fs-clone-manager.php:1294
+msgid "Is %2$s a new website?"
+msgstr "Czy %2$s jest nową stroną?"
+
+#: includes/managers/class-fs-clone-manager.php:1295
+msgid "Yes, %2$s is a new and different website that is separate from %4$s."
+msgstr "Tak, %2$s jest nową i inną stroną, która jest oddzielona od %4$s."
+
+#: includes/managers/class-fs-clone-manager.php:1297
+msgid "It requires license activation."
+msgstr "Wymaga aktywacji licencji."
+
+#: includes/managers/class-fs-clone-manager.php:1304
+msgid "New Website"
+msgstr "Nowa strona"
+
+#: includes/managers/class-fs-clone-manager.php:1418
+msgid "You marked this website, %s, as a temporary duplicate of %s."
+msgstr "Oznaczyłeś tę stronę, %s, jako tymczasowy duplikat %s."
+
+#: includes/managers/class-fs-clone-manager.php:1419
+msgid "You marked this website, %s, as a temporary duplicate of these sites"
+msgstr "Oznaczyłeś tę stronę, %s, jako tymczasowy duplikat tych stron"
+
+#: includes/managers/class-fs-clone-manager.php:1433
+msgid ""
+"%s automatic security & feature updates and paid functionality will keep "
+"working without interruptions until %s (or when your license expires, "
+"whatever comes first)."
+msgstr ""
+"Automatyczne aktualizacje bezpieczeństwa i funkcji %s oraz funkcje płatne będą nadal "
+"działać bez przerw do %s (lub gdy Twoja licencja wygaśnie, "
+"cokolwiek nastąpi wcześniej)."
+
+#: includes/managers/class-fs-clone-manager.php:1439
+msgid "The following products'"
+msgstr "Poniższe produkty"
+
+#: includes/managers/class-fs-clone-manager.php:1447
+msgid ""
+"If this is a long term duplicate, to keep automatic updates and paid "
+"functionality after %s, please %s."
+msgstr ""
+"Jeśli jest to długoterminowy duplikat, aby zachować automatyczne aktualizacje i funkcje "
+"płatne po %s, proszę %s."
+
+#: includes/managers/class-fs-clone-manager.php:1449
+msgid "activate a license here"
+msgstr "aktywuj licencję tutaj"
+
+#: includes/managers/class-fs-permission-manager.php:191
+msgid "View Basic Website Info"
+msgstr "Wyświetl podstawowe informacje o stronie"
+
+#: includes/managers/class-fs-permission-manager.php:192
+msgid "Homepage URL & title, WP & PHP versions, and site language"
+msgstr "URL i tytuł strony, wersje WP i PHP oraz język strony"
+
+#: includes/managers/class-fs-permission-manager.php:195
+#. translators: %s: 'Plugin' or 'Theme'
+msgid ""
+"To provide additional functionality that's relevant to your website, avoid "
+"WordPress or PHP version incompatibilities that can break your website, and "
+"recognize which languages & regions the %s should be translated and "
+"tailored to."
+msgstr ""
+"Aby zapewnić dodatkową funkcjonalność odpowiednią dla Twojej strony, uniknąć "
+"niekompatybilności wersji WordPress lub PHP, które mogą uszkodzić Twoją stronę, oraz "
+"rozpoznać, do jakich języków i regionów %s powinien być przetłumaczony i "
+"dostosowany."
+
+#: includes/managers/class-fs-permission-manager.php:207
+msgid "View Basic %s Info"
+msgstr "Wyświetl podstawowe informacje o %s"
+
+#: includes/managers/class-fs-permission-manager.php:210
+#. translators: %s: 'Plugin' or 'Theme'
+msgid "Current %s & SDK versions, and if active or uninstalled"
+msgstr "Aktualne wersje %s i SDK oraz czy aktywny czy odinstalowany"
+
+#: includes/managers/class-fs-permission-manager.php:261
+msgid "View License Essentials"
+msgstr "Wyświetl podstawowe informacje o licencji"
+
+#: includes/managers/class-fs-permission-manager.php:272
+#. translators: %s: 'Plugin' or 'Theme'
+msgid ""
+"To let you manage & control where the license is activated and ensure %s "
+"security & feature updates are only delivered to websites you authorize."
+msgstr ""
+"Aby umożliwić Ci zarządzanie i kontrolę miejsca aktywacji licencji oraz zapewnić, "
+"że aktualizacje bezpieczeństwa i funkcji %s są dostarczane tylko do stron, które autoryzujesz."
+
+#: includes/managers/class-fs-permission-manager.php:284
+msgid "View %s State"
+msgstr "Wyświetl stan %s"
+
+#: includes/managers/class-fs-permission-manager.php:287
+#. translators: %s: 'Plugin' or 'Theme'
+msgid "Is active, deactivated, or uninstalled"
+msgstr "Czy aktywny, dezaktywowany lub odinstalowany"
+
+#: includes/managers/class-fs-permission-manager.php:290
+msgid "So you can reuse the license when the %s is no longer active."
+msgstr "Abyś mógł ponownie użyć licencji, gdy %s nie będzie już aktywny."
+
+#: includes/managers/class-fs-permission-manager.php:326
+msgid "View Diagnostic Info"
+msgstr "Wyświetl informacje diagnostyczne"
+
+#: includes/managers/class-fs-permission-manager.php326,
+#: includes/managers/class-fs-permission-manager.php:363
+msgid "optional"
+msgstr "opcjonalnie"
+
+#: includes/managers/class-fs-permission-manager.php:327
+msgid "WordPress & PHP versions, site language & title"
+msgstr "Wersje WordPress i PHP, język i tytuł strony"
+
+#: includes/managers/class-fs-permission-manager.php:330
+#. translators: %s: 'Plugin' or 'Theme'
+msgid ""
+"To avoid breaking your website due to WordPress or PHP version "
+"incompatibilities, and recognize which languages & regions the %s should be "
+"translated and tailored to."
+msgstr ""
+"Aby uniknąć uszkodzenia Twojej strony z powodu niekompatybilności wersji WordPress lub PHP "
+"oraz rozpoznać, do jakich języków i regionów %s powinien być przetłumaczony i "
+"dostosowany."
+
+#: includes/managers/class-fs-permission-manager.php:363
+msgid "View Plugins & Themes List"
+msgstr "Wyświetl listę wtyczek i motywów"
+
+#: includes/managers/class-fs-permission-manager.php:364
+msgid "Names, slugs, versions, and if active or not"
+msgstr "Nazwy, slugi, wersje i czy są aktywne czy nie"
+
+#: includes/managers/class-fs-permission-manager.php:365
+msgid ""
+"To ensure compatibility and avoid conflicts with your installed plugins and "
+"themes."
+msgstr ""
+"Aby zapewnić kompatybilność i uniknąć konfliktów z zainstalowanymi wtyczkami i "
+"motywami."
+
+#: includes/managers/class-fs-permission-manager.php:382
+msgid "View Basic Profile Info"
+msgstr "Wyświetl podstawowe informacje o profilu"
+
+#: includes/managers/class-fs-permission-manager.php:383
+msgid "Your WordPress user's: first & last name, and email address"
+msgstr "Imię i nazwisko użytkownika WordPress oraz adres e-mail"
+
+#: includes/managers/class-fs-permission-manager.php:384
+msgid ""
+"Never miss important updates, get security warnings before they become "
+"public knowledge, and receive notifications about special offers and "
+"awesome new features."
+msgstr ""
+"Nigdy nie przegap ważnych aktualizacji, otrzymuj ostrzeżenia o bezpieczeństwie, zanim staną się "
+"publicznie znane, i otrzymuj powiadomienia o specjalnych ofertach i "
+"świetnych nowych funkcjach."
+
+#: includes/managers/class-fs-permission-manager.php:405
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: includes/managers/class-fs-permission-manager.php:406
+msgid "Updates, announcements, marketing, no spam"
+msgstr "Aktualizacje, ogłoszenia, marketing, bez spamu"
+
+#: templates/account/billing.php:33
+msgid "Billing"
+msgstr "Faktury"
+
+#: templates/account/billing.php38, templates/account/billing.php:38
+msgid "Business name"
+msgstr "Nazwa firmy"
+
+#: templates/account/billing.php39, templates/account/billing.php:39
+msgid "Tax / VAT ID"
+msgstr "NIP / VAT ID"
+
+#: templates/account/billing.php42, templates/account/billing.php42,
+#: templates/account/billing.php43, templates/account/billing.php:43
+msgid "Address Line %d"
+msgstr "Linia adresu %d"
+
+#: templates/account/billing.php46, templates/account/billing.php:46
+msgid "City"
+msgstr "Miasto"
+
+#: templates/account/billing.php46, templates/account/billing.php:46
+msgid "Town"
+msgstr "Miasto"
+
+#: templates/account/billing.php47, templates/account/billing.php:47
+msgid "ZIP / Postal Code"
+msgstr "Kod pocztowy"
+
+#: templates/account/billing.php:302
+msgid "Country"
+msgstr "Kraj"
+
+#: templates/account/billing.php:304
+msgid "Select Country"
+msgstr "Wybierz kraj"
+
+#: templates/account/billing.php311, templates/account/billing.php:312
+msgid "State"
+msgstr "Województwo"
+
+#: templates/account/billing.php311, templates/account/billing.php:312
+msgid "Province"
+msgstr "Prowincja"
+
+#: templates/account/payments.php:29
+msgid "Payments"
+msgstr "Platby"
+
+#: templates/account/payments.php:36
+msgid "Date"
+msgstr "Data"
+
+#: templates/account/payments.php:37
+msgid "Amount"
+msgstr "Kwota"
+
+#: templates/account/payments.php38, templates/account/payments.php:50
+msgid "Invoice"
+msgstr "Faktura"
+
+#: templates/checkout/frame.php:77
+msgid "Checkout"
+msgstr "Kasa"
+
+#: templates/checkout/frame.php:77
+msgid "PCI compliant"
+msgstr "Zgodny z PCI"
+
+#: templates/checkout/process-redirect.php:41
+msgid "Processing, please wait and do not close or refresh this window..."
+msgstr "Przetwarzanie, proszę czekać i nie zamykaj ani nie odświeżaj tego okna..."
+
+#: templates/checkout/redirect.php:87
+msgid "Redirecting, please <a href=\"%1$s\">click here</a> if you're stuck..."
+msgstr "Przekierowywanie, proszę <a href=\"%1$s\">kliknij tutaj</a>, jeśli utkniesz..."
+
+#: templates/debug/api-calls.php:56
+msgid "API"
+msgstr "API"
+
+#: templates/debug/api-calls.php:68
+msgid "Method"
+msgstr "Metoda"
+
+#: templates/debug/api-calls.php:69
+msgid "Code"
+msgstr "Kód"
+
+#: templates/debug/api-calls.php:70
+msgid "Length"
+msgstr "Długość"
+
+#: templates/debug/api-calls.php:73
+msgid "Body"
+msgstr "Treść" 
+
+#: templates/debug/api-calls.php:75
+msgid "Result"
+msgstr "Wynik"
+
+#: templates/debug/api-calls.php:76
+msgid "Start"
+msgstr "Początek"
+
+#: templates/debug/api-calls.php:77
+msgid "End"
+msgstr "Koniec"
+
+#: templates/debug/logger.php:15
+msgid "Log"
+msgstr "Log"
+
+#: templates/debug/plugins-themes-sync.php18,
+#: templates/debug/scheduled-crons.php:102
+#. translators: %s: time period (e.g. In "2 hours")
+msgid "In %s"
+msgstr "Za %s"
+
+#: templates/debug/plugins-themes-sync.php20,
+#: templates/debug/scheduled-crons.php:104
+#. translators: %s: time period (e.g. "2 hours" ago)
+msgid "%s ago"
+msgstr "%s temu"
+
+#: templates/debug/plugins-themes-sync.php:23
+msgid "Plugins & Themes Sync"
+msgstr "Synchronizacja wtyczek i motywów"
+
+#: templates/debug/plugins-themes-sync.php:28
+msgid "Total"
+msgstr "Razem"
+
+#: templates/debug/plugins-themes-sync.php29,
+#: templates/debug/scheduled-crons.php:95
+msgid "Last"
+msgstr "Ostatnio"
+
+#: templates/debug/scheduled-crons.php86,
+#: templates/debug/scheduled-crons.php:83
+msgid "Scheduled Crons"
+msgstr "Zaplanowane crony"
+
+#: templates/debug/scheduled-crons.php:92
+msgid "Module"
+msgstr "Moduł"
+
+#: templates/debug/scheduled-crons.php:93
+msgid "Module Type"
+msgstr "Typ modułu"
+
+#: templates/debug/scheduled-crons.php:94
+msgid "Cron Type"
+msgstr "Typ crona" 
+
+#: templates/debug/scheduled-crons.php:96
+msgid "Next"
+msgstr "Następny"
+
+#: templates/forms/affiliation.php:86
+msgid "Non-expiring"
+msgstr "Niewygasający" 
+
+#: templates/forms/affiliation.php:89
+msgid "Apply to become an affiliate"
+msgstr "Złóż wniosek o dołączenie do programu partnerskiego" 
+
+#: templates/forms/affiliation.php:137
+msgid ""
+"Due to violation of our affiliation terms, we decided to temporarily block "
+"your affiliation account. If you have any questions, please contact support."
+msgstr ""
+"Z powodu naruszenia warunków naszego programu partnerskiego zdecydowaliśmy się tymczasowo zablokować "
+"Twoje konto partnerskie. Jeśli masz jakieś pytania, skontaktuj się z pomocą techniczną."
+
+#: templates/forms/affiliation.php:134
+msgid ""
+"Thank you for applying for our affiliate program, unfortunately, we've "
+"decided at this point to reject your application. Please try again in 30 "
+"days."
+msgstr ""
+"Dziękujemy za złożenie wniosku o nasz program partnerski, niestety, "
+"w tej chwili zdecydowaliśmy o odrzuceniu Twojego wniosku. Spróbuj ponownie za 30 "
+"dni."
+
+#: templates/forms/affiliation.php:131
+msgid "Your affiliation account was temporarily suspended."
+msgstr "Twoje konto partnerskie zostało tymczasowo zawieszone."
+
+#: templates/forms/affiliation.php:128
+msgid ""
+"Thank you for applying for our affiliate program, we'll review your details "
+"during the next 14 days and will get back to you with further information."
+msgstr ""
+"Dziękujemy za złożenie wniosku o nasz program partnerski, w ciągu "
+"następnych 14 dni przejrzymy Twoje dane i skontaktujemy się z Tobą z dalszymi "
+"informacjami."
+
+#: templates/forms/affiliation.php:113
+msgid ""
+"Your affiliate application for %s has been accepted! Log in to your "
+"affiliate area at: %s."
+msgstr ""
+"Twój wniosek partnerski dla %s został zaakceptowany! Zaloguj się do "
+"strefy partnerskiej pod adresem: %s."
+
+#: templates/forms/affiliation.php:150
+msgid "Like the %s? Become our ambassador and earn cash ;-)"
+msgstr "Podoba Ci się %s? Zostań naszym ambasadorem i zarabiaj pieniądze ;-)"
+
+#: templates/forms/affiliation.php:151
+msgid ""
+"Refer new customers to our %s and earn %s commission on each successful "
+"sale you refer!"
+msgstr ""
+"Polecaj nowych klientów do naszego %s i zarabiaj %s prowizji od każdego udanego "
+"sprzedaży, którą polecasz!"
+
+#: templates/forms/affiliation.php:154
+msgid "Program Summary"
+msgstr "Podsumowanie programu"
+
+#: templates/forms/affiliation.php:156
+msgid "%s commission when a customer purchases a new license."
+msgstr "%s prowizji, gdy klient zakupi nową licencję."
+
+#: templates/forms/affiliation.php:158
+msgid "Get commission for automated subscription renewals."
+msgstr "Otrzymuj prowizję za automatyczne odnowienia subskrypcji."
+
+#: templates/forms/affiliation.php:161
+msgid "%s tracking cookie after the first visit to maximize earnings potential."
+msgstr "%s cookie śledzenia po pierwszej wizycie, aby zmaksymalizować potencjał zarobkowy." 
+
+#: templates/forms/affiliation.php:164
+msgid "Unlimited commissions."
+msgstr "Nieograniczone prowizje."
+
+#: templates/forms/affiliation.php:166
+msgid "%s minimum payout amount."
+msgstr "%s minimalna kwota wypłaty." 
+
+#: templates/forms/affiliation.php:167
+msgid "Payouts are in USD and processed monthly via PayPal."
+msgstr "Wypłaty są w USD i przetwarzane miesięcznie przez PayPal." 
+
+#: templates/forms/affiliation.php:168
+msgid ""
+"As we reserve 30 days for potential refunds, we only pay commissions that "
+"are older than 30 days."
+msgstr ""
+"Ponieważ rezerwujemy 30 dni na potencjalne zwroty, wypłacamy tylko prowizje, "
+"które są starsze niż 30 dni."
+
+#: templates/forms/affiliation.php:171
+msgid "Affiliate"
+msgstr "Partner"
+
+#: templates/forms/affiliation.php174, templates/forms/resend-key.php:23
+msgid "Email address"
+msgstr "Adres e-mail"
+
+#: templates/forms/affiliation.php:178
+msgid "Full name"
+msgstr "Imię i nazwisko"
+
+#: templates/forms/affiliation.php:182
+msgid "PayPal account email address"
+msgstr "Adres e-mail konta PayPal"
+
+#: templates/forms/affiliation.php:186
+msgid "Where are you going to promote the %s?"
+msgstr "Gdzie zamierzasz promować %s?"
+
+#: templates/forms/affiliation.php:188
+msgid ""
+"Enter the domain of your website or other websites from where you plan to "
+"promote the %s."
+msgstr ""
+"Wprowadź domenę swojej strony lub innych stron, z których planujesz "
+"promować %s."
+
+#: templates/forms/affiliation.php:190
+msgid "Add another domain"
+msgstr "Dodaj inną domenę"
+
+#: templates/forms/affiliation.php:194
+msgid "Extra Domains"
+msgstr "Dodatkowe domeny"
+
+#: templates/forms/affiliation.php:195
+msgid "Extra domains where you will be marketing the product from."
+msgstr "Dodatkowe domeny, z których będziesz prowadzić marketing produktu."
+
+#: templates/forms/affiliation.php:205
+msgid "Promotion methods"
+msgstr "Metody promowania"
+
+#: templates/forms/affiliation.php:208
+msgid "Social media (Facebook, Twitter, etc.)"
+msgstr "Media społecznościowe (Facebook, Twitter itp.)"
+
+#: templates/forms/affiliation.php:212
+msgid "Mobile apps"
+msgstr "Aplikacje mobilne"
+
+#: templates/forms/affiliation.php:216
+msgid "Website, email, and social media statistics (optional)"
+msgstr "Statystyki strony, e-maila i mediów społecznościowych (opcjonalne)"
+
+#: templates/forms/affiliation.php:219
+msgid ""
+"Please feel free to provide any relevant website or social media "
+"statistics, e.g. monthly unique site visits, number of email subscribers, "
+"followers, etc. (we will keep this information confidential)."
+msgstr ""
+"Proszę podać odpowiednie statystyki strony lub mediów społecznościowych, "
+"np. miesięczną liczbę unikalnych wizyt, liczbę subskrybentów e-mail, "
+"obserwatorów itp. (zachowamy te informacje w tajemnicy)."
+
+#: templates/forms/affiliation.php:223
+msgid "How will you promote us?"
+msgstr "Jak będziesz nas promować?"
+
+#: templates/forms/affiliation.php:226
+msgid ""
+"Please provide details on how you intend to promote %s (please be as "
+"specific as possible)."
+msgstr ""
+"Proszę podać szczegóły, jak zamierzasz promować %s (proszę być "
+"jak najbardziej konkretnym)."
+
+#: templates/forms/affiliation.php238, templates/forms/resend-key.php22,
+#: templates/forms/subscription-cancellation.php148,
+#: templates/account/partials/disconnect-button.php:92
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: templates/forms/affiliation.php:240
+msgid "Become an affiliate"
+msgstr "Zostań partnerem"
+
+#: templates/forms/data-debug-mode.php:25
+msgid "Please enter the license key to enable the debug mode:"
+msgstr "Wprowadź klucz licencji, aby włączyć tryb debugowania:"
+
+#: templates/forms/data-debug-mode.php:27
+msgid ""
+"To enter the debug mode, please enter the secret key of the license owner "
+"(UserID = %d), which you can find in your \"My Profile\" section of your "
+"User Dashboard:"
+msgstr ""
+"Aby wejść w tryb debugowania, wpisz tajny klucz właściciela licencji "
+"(UserID = %d), który możesz znaleźć w sekcji "Mój profil" w "
+"panelu użytkownika:"
+
+#: templates/forms/data-debug-mode.php:32
+msgid "Submit"
+msgstr "Wyślij" 
+
+#: templates/forms/data-debug-mode.php:36
+msgid "User key"
+msgstr "Klucz użytkownika" 
+
+#: templates/forms/email-address-update.php:32
+msgid "Email address update"
+msgstr "Aktualizacja adresu e-mail" 
+
+#: templates/forms/email-address-update.php:38
+msgid "Enter the new email address"
+msgstr "Wprowadź nowy adres e-mail" 
+
+#: templates/forms/email-address-update.php:42
+msgid "Are both %s and %s your email addresses?"
+msgstr "Czy oba %s i %s to Twoje adresy e-mail?" 
+
+#: templates/forms/email-address-update.php:50
+msgid "Yes - both addresses are mine"
+msgstr "Tak - oba adresy są moje" 
+
+#: templates/forms/email-address-update.php:57
+msgid "%s is my client's email address"
+msgstr "%s to adres e-mail mojego klienta" 
+
+#: templates/forms/email-address-update.php:66
+msgid "%s is my email address"
+msgstr "%s to mój adres e-mail" 
+
+#: templates/forms/email-address-update.php:75
+msgid "Would you like to merge %s into %s?"
+msgstr "Czy chcesz scalić %s do %s?" 
+
+#: templates/forms/email-address-update.php:84
+msgid "Yes - move all my data and assets from %s to %s"
+msgstr "Tak - przenieś wszystkie moje dane i zasoby z %s do %s"
+
+#: templates/forms/email-address-update.php:94
+msgid "No - only move this site's data to %s"
+msgstr "Nie - przenieś tylko dane tej strony do %s" 
+
+#: templates/forms/email-address-update.php292,
+#: templates/forms/email-address-update.php:298
+msgid "Update"
+msgstr "Zaktualizuj"
+
+#: templates/forms/license-activation.php:23
+msgid ""
+"Please enter the license key that you received in the email right after the "
+"purchase:"
+msgstr ""
+"Wpisz klucz licencji, który otrzymałeś w e-mailu zaraz po "
+"zakupie:"
+
+#: templates/forms/license-activation.php:28
+msgid "Update License"
+msgstr "Zaktualizuj licencję"
+
+#: templates/forms/license-activation.php:34
+msgid ""
+"The %1$s will be periodically sending essential license data to %2$s to "
+"check for security and feature updates, and verify the validity of your "
+"license."
+msgstr ""
+"%1$s będzie okresowo wysyłać istotne dane licencji do %2$s w celu "
+"sprawdzania aktualizacji bezpieczeństwa i funkcji oraz weryfikacji ważności Twojej "
+"licencji."
+
+#: templates/forms/license-activation.php:39
+msgid "Agree & Activate License"
+msgstr "Zgadzam się i aktywuj licencję"
+
+#: templates/forms/license-activation.php:206
+msgid "Associate with the license owner's account."
+msgstr "Powiąż z kontem właściciela licencji."
+
+#: templates/forms/optout.php:104
+msgid "Keep automatic updates"
+msgstr "Zachowaj automatyczne aktualizacje"
+
+#: templates/forms/optout.php:44
+msgid "Communication"
+msgstr "Komunikacja"
+
+#: templates/forms/optout.php:56
+msgid "Stay Connected"
+msgstr "Pozostań połączony"
+
+#: templates/forms/optout.php:61
+msgid "Diagnostic Info"
+msgstr "Informacje diagnostyczne"
+
+#: templates/forms/optout.php:77
+msgid "Keep Sharing"
+msgstr "Kontynuuj udostępnianie"
+
+#: templates/forms/optout.php:82
+msgid "Extensions"
+msgstr "Rozszerzenia"
+
+#: templates/forms/premium-versions-upgrade-handler.php:40
+msgid "There is a new version of %s available."
+msgstr "Dostępna jest nowa wersja %s."
+
+#: templates/forms/premium-versions-upgrade-handler.php:41
+msgid " %s to access version %s security & feature updates, and support."
+msgstr ""
+" %s, aby uzyskać dostęp do wersji %s z aktualizacjami bezpieczeństwa i funkcji oraz wsparciem."
+
+#: templates/forms/premium-versions-upgrade-handler.php:54
+msgid "New Version Available"
+msgstr "Dostępna nowa wersja"
+
+#: templates/forms/resend-key.php:21
+msgid "Send License Key"
+msgstr "Wyślij klucz licencji"
+
+#: templates/forms/resend-key.php:58
+msgid ""
+"Enter the email address you've used during the purchase and we will resend "
+"you the license key."
+msgstr ""
+"Wpisz adres e-mail, której użyłeś podczas zakupu, a my prześlemy Ci "
+"klucz licencji ponownie."
+
+#: templates/forms/resend-key.php:59
+msgid ""
+"Enter the email address you've used for the upgrade below and we will "
+"resend you the license key."
+msgstr ""
+"Wpisz adres e-mail, której użyłeś do aktualizacji poniżej, a my prześlemy Ci "
+"klucz licencji ponownie."
+
+#: templates/forms/subscription-cancellation.php:38
+msgid ""
+"Deactivating or uninstalling the %s will automatically disable the license, "
+"which you'll be able to use on another site."
+msgstr ""
+"Deaktywacja lub odinstalowanie %s automatycznie wyłączy licencję, "
+"którą będziesz mógł użyć na innej stronie."
+
+#: templates/forms/subscription-cancellation.php:43
+msgid ""
+"Uninstalling the %s will automatically disable the license, which you'll be "
+"able to use on another site."
+msgstr ""
+"Odinstalowanie %s automatycznie wyłączy licencję, którą będziesz "
+"mógł użyć na innej stronie."
+
+#: templates/forms/subscription-cancellation.php:53
+msgid ""
+"In case you are NOT planning on using this %s on this site (or any other "
+"site) - would you like to cancel the %s as well?"
+msgstr ""
+"Jeśli NIE planujesz używać tego %s na tej stronie (lub żadnej innej "
+"stronie) - czy chcesz również anulować %s?"
+
+#: templates/forms/subscription-cancellation.php:63
+msgid ""
+"Cancel %s - I no longer need any security & feature updates, nor support "
+"for %s because I'm not planning to use the %s on this, or any other site."
+msgstr ""
+"Anuluj %s - Nie potrzebuję już żadnych aktualizacji bezpieczeństwa i funkcji, ani wsparcia "
+"dla %s, ponieważ nie planuję używać %s na tej ani na żadnej innej stronie."
+
+#: templates/forms/subscription-cancellation.php:74
+msgid ""
+"Don't cancel %s - I'm still interested in getting security & feature "
+"updates, as well as be able to contact support."
+msgstr ""
+"Nie anuluj %s - Nadal jestem zainteresowany otrzymywaniem aktualizacji bezpieczeństwa i funkcji, "
+"a także możliwością kontaktu ze wsparciem."
+
+#: templates/forms/subscription-cancellation.php:109
+msgid ""
+"Once your license expires you will no longer be able to use the %s, unless "
+"you activate it again with a valid premium license."
+msgstr ""
+"Gdy Twoja licencja wygaśnie, nie będziesz już mógł używać %s, chyba że "
+"aktywujesz ją ponownie za pomocą ważnej licencji premium."
+
+#: templates/forms/subscription-cancellation.php:142
+msgid "Cancel %s?"
+msgstr "Anulować %s?"
+
+#: templates/forms/subscription-cancellation.php:149
+msgid "Proceed"
+msgstr "Kontynuuj"
+
+#: templates/forms/subscription-cancellation.php197,
+#: templates/forms/deactivation/form.php:216
+msgid "Cancel %s & Proceed"
+msgstr "Anuluj %s i kontynuuj"
+
+#: templates/forms/trial-start.php:22
+#. translators: %1$s: Number of trial days; %2$s: Plan name;
+msgid ""
+"You are 1-click away from starting your %1$s-day free trial of the %2$s "
+"plan."
+msgstr ""
+"Jesteś o jedno kliknięcie od rozpoczęcia %1$s-dniowej bezpłatnej wersji próbnej planu %2$s."
+
+#: templates/forms/trial-start.php:28
+#. translators: %s: Link to freemius.com
+msgid ""
+"For compliance with the WordPress.org guidelines, before we start the trial "
+"we ask that you opt in with your user and non-sensitive site information, "
+"allowing the %s to periodically send data to %s to check for version "
+"updates and to validate your trial."
+msgstr ""
+"Aby spełnić wytyczne WordPress.org, przed rozpoczęciem wersji próbnej "
+"prosimy Cię o zgodę na udostępnienie informacji o użytkowniku i nie-wrażliwych informacjach o stronie, "
+"co pozwoli %s okresowo wysyłać dane do %s w celu sprawdzania "
+"aktualizacji wersji i weryfikacji Twojej wersji próbnej."
+
+#: templates/forms/user-change.php:26
+msgid "By changing the user, you agree to transfer the account ownership to:"
+msgstr "Zmieniając użytkownika, zgadzasz się na przeniesienie własności konta do:"
+
+#: templates/forms/user-change.php:28
+msgid "I Agree - Change User"
+msgstr "Zgadzam się - Zmień użytkownika"
+
+#: templates/forms/user-change.php:30
+msgid "Enter email address"
+msgstr "Wprowadź adres e-mail"
+
+#: templates/js/permissions.php337, templates/js/permissions.php:485
+msgid "Saved"
+msgstr "Zapisano"
+
+#: templates/js/style-premium-theme.php:39
+msgid "Premium"
+msgstr "Premium"
+
+#: templates/js/style-premium-theme.php:42
+msgid "Beta"
+msgstr "Beta"
+
+#: templates/partials/network-activation.php:36
+msgid "Activate license on all pending sites."
+msgstr "Aktywuj licencję na wszystkich oczekujących stronach."
+
+#: templates/partials/network-activation.php:37
+msgid "Apply on all pending sites."
+msgstr "Zastosuj na wszystkich oczekujących stronach."
+
+#: templates/partials/network-activation.php:32
+msgid "Activate license on all sites in the network."
+msgstr "Aktywuj licencję na wszystkich stronach w sieci."
+
+#: templates/partials/network-activation.php:33
+msgid "Apply on all sites in the network."
+msgstr "Zastosuj na wszystkich stronach w sieci."
+
+#: templates/partials/network-activation.php45,
+#: templates/partials/network-activation.php:79
+msgid "allow"
+msgstr "zezwól"
+
+#: templates/partials/network-activation.php48,
+#: templates/partials/network-activation.php:82
+msgid "delegate"
+msgstr "deleguj"
+
+#: templates/partials/network-activation.php52,
+#: templates/partials/network-activation.php:86
+msgid "skip"
+msgstr "pomiń"
+
+#: templates/plugin-info/description.php67,
+#: templates/plugin-info/screenshots.php:26
+msgid "Click to view full-size screenshot %d"
+msgstr "Kliknij, aby wyświetlić zrzut ekranu w pełnym rozmiarze %d"
+
+#: templates/plugin-info/features.php:55
+msgid "Unlimited Updates"
+msgstr "Nieograniczone aktualizacje"
+
+#: templates/account/partials/activate-license-button.php:46
+msgid "Localhost"
+msgstr "Localhost"
+
+#: templates/account/partials/activate-license-button.php:51
+msgid "Last license"
+msgstr "Ostatnia licencja"
+
+#: templates/account/partials/addon.php:200
+msgid "No expiration"
+msgstr "Bez wygaśnięcia"
+
+#: templates/account/partials/addon.php:190
+msgid "Cancelled"
+msgstr "Anulowano"
+
+#: templates/account/partials/disconnect-button.php:78
+#. translators: %s is replaced with the website's homepage address.
+msgid ""
+"Disconnecting the website will permanently remove %s from your User "
+"Dashboard's account."
+msgstr ""
+"Rozłączenie strony spowoduje trwałe usunięcie %s z konta "
+"Twojego panelu użytkownika."
+
+#: templates/account/partials/disconnect-button.php:74
+msgid ""
+"By disconnecting the website, previously shared diagnostic data about %1$s "
+"will be deleted and no longer visible to %2$s."
+msgstr ""
+"W wyniku rozłączenia strony wcześniej udostępnione dane diagnostyczne o %1$s "
+"zostaną usunięte i nie będą już widoczne dla %2$s."
+
+#: templates/account/partials/disconnect-button.php:84
+#. translators: %1$s is replaced by the paid plan name, %2$s is replaced with
+#. an anchor link with the text "User Dashboard".
+msgid ""
+"If you wish to cancel your %1$s plan's subscription instead, please "
+"navigate to the %2$s and cancel it there."
+msgstr ""
+"Jeśli chcesz zamiast tego anulować subskrypcję planu %1$s, przejdź do %2$s i anuluj ją tam."
+
+#: templates/account/partials/disconnect-button.php:88
+msgid "Are you sure you would like to proceed with the disconnection?"
+msgstr "Czy na pewno chcesz kontynuować rozłączenie?"
+
+#: templates/account/partials/site.php:190
+msgid "Owner Name"
+msgstr "Nazwa właściciela"
+
+#: templates/account/partials/site.php:202
+msgid "Owner Email"
+msgstr "E-mail właściciela"
+
+#: templates/account/partials/site.php:214
+msgid "Owner ID"
+msgstr "ID właściciela"
+
+#: templates/account/partials/site.php:288
+msgid "Subscription"
+msgstr "Subskrypcja"
+
+#: templates/forms/deactivation/contact.php:19
+msgid "Sorry for the inconvenience and we are here to help if you give us a chance."
+msgstr ""
+"Przepraszamy za niedogodności i jesteśmy tutaj, aby pomóc, jeśli nam dasz szansę."
+
+#: templates/forms/deactivation/contact.php:22
+msgid "Contact Support"
+msgstr "Skontaktuj się ze wsparciem"
+
+#: templates/forms/deactivation/form.php:65
+msgid "Anonymous feedback"
+msgstr "Anonimowa opinia"
+
+#: templates/forms/deactivation/form.php:71
+msgid "hour"
+msgstr "godzina"
+
+#: templates/forms/deactivation/form.php:76
+msgid "hours"
+msgstr "godziny"
+
+#: templates/forms/deactivation/form.php81,
+#: templates/forms/deactivation/form.php:86
+msgid "days"
+msgstr "dni"
+
+#: templates/forms/deactivation/form.php:106
+msgid "Deactivate"
+msgstr "Deaktywuj"
+
+#: templates/forms/deactivation/form.php:108
+msgid "Activate %s"
+msgstr "Aktywuj %s"
+
+#: templates/forms/deactivation/form.php:111
+msgid "Submit & %s"
+msgstr "Wyślij & %s"
+
+#: templates/forms/deactivation/form.php:130
+msgid "Quick Feedback"
+msgstr "Szybka opinia"
+
+#: templates/forms/deactivation/form.php:134
+msgid "If you have a moment, please let us know why you are %s"
+msgstr "Jeśli masz chwilę, daj nam znać, dlaczego %s"
+
+#: templates/forms/deactivation/form.php:134
+msgid "deactivating"
+msgstr "deaktywujesz"
+
+#: templates/forms/deactivation/form.php:134
+msgid "switching"
+msgstr "przełączasz"
+
+#: templates/forms/deactivation/form.php:448
+msgid "Kindly tell us the reason so we can improve."
+msgstr "Proszę podać powód, abyśmy mogli ulepszyć."
+
+#: templates/forms/deactivation/form.php:478
+msgid "Snooze & %s"
+msgstr "Odłóż & %s"
+
+#: templates/forms/deactivation/form.php:638
+msgid "Yes - %s"
+msgstr "Tak - %s"
+
+#: templates/forms/deactivation/form.php:645
+msgid "Skip & %s"
+msgstr "Pomiń & %s"
+
+#: templates/forms/deactivation/retry-skip.php:21
+msgid "Click here to use the plugin anonymously"
+msgstr "Kliknij tutaj, aby używać wtyczki anonimowo"
+
+#: templates/forms/deactivation/retry-skip.php:23
+msgid ""
+"You might have missed it, but you don't have to share any data and can just "
+"%s the opt-in."
+msgstr ""
+"Może to przegapiłeś, ale nie musisz udostępniać żadnych danych i możesz po prostu "
+"%s zgodę."
+
+#: includes/class-freemius.php4561, includes/class-freemius.php21022,
+#: includes/class-freemius.php:24774
+msgctxt "interjection expressing joy or exuberance"
+msgid "Yee-haw"
+msgstr "Hurra"
+
+#: includes/class-freemius.php:4575
+msgctxt "addonX cannot run without pluginY"
+msgid "%s cannot run without %s."
+msgstr "%s nie może działać bez %s."
+
+#: includes/class-freemius.php:4576
+msgctxt "addonX cannot run..."
+msgid "%s cannot run without the plugin."
+msgstr "%s nie może działać bez tej wtyczki."
+
+#: includes/class-freemius.php4578, includes/class-freemius.php5806,
+#: includes/class-freemius.php13565, includes/class-freemius.php14326,
+#: includes/class-freemius.php18122, includes/class-freemius.php18242,
+#: includes/class-freemius.php18419, includes/class-freemius.php20753,
+#: includes/class-freemius.php21876, includes/class-freemius.php22918,
+#: includes/class-freemius.php23048, includes/class-freemius.php23191,
+#: templates/add-ons.php:57
+msgctxt "exclamation"
+msgid "Oops"
+msgstr "Ups"
+
+#: includes/class-freemius.php:24062
+msgctxt "exclamation"
+msgid "Hey"
+msgstr "Cześć"
+
+#: includes/class-freemius.php5483, includes/class-freemius.php:7506
+msgctxt ""
+"Used to express elation, enthusiasm, or triumph (especially in electronic "
+"communication)."
+msgid "W00t"
+msgstr "Juhu!"
+
+#: includes/class-freemius.php:6828
+msgctxt "Part of the message telling the user what they should receive via email."
+msgid "a license key"
+msgstr "klucz licencji"
+
+#: includes/class-freemius.php:6822
+msgctxt "Part of the message telling the user what they should receive via email."
+msgid "the installation instructions"
+msgstr "instrukcje instalacji"
+
+#: includes/class-freemius.php:6844
+msgctxt "Part of an activation link message."
+msgid "Click here"
+msgstr "Kliknij tutaj"
+
+#: includes/class-freemius.php:6851
+msgctxt ""
+"Part of the message that tells the user to check their spam folder for a "
+"specific email."
+msgid "the product's support email address"
+msgstr "adres e-mail wsparcia produktu"
+
+#: includes/class-freemius.php:6998
+msgctxt "%s - plugin name. As complete \"PluginX\" activation now"
+msgid "Complete \"%s\" Activation Now"
+msgstr "Zakończ aktywację \"%s\""
+
+#: includes/class-freemius.php:18976
+msgctxt "ASCII arrow left icon"
+msgid "&#x2190;"
+msgstr "&#x2190;"
+
+#: includes/class-freemius.php:18976
+msgctxt "ASCII arrow right icon"
+msgid "&#x27a4;"
+msgstr "&#x27a4;"
+
+#: includes/class-freemius.php:18994
+msgctxt "noun"
+msgid "Pricing"
+msgstr "Cennik"
+
+#: includes/fs-plugin-info-dialog.php:1239
+msgctxt "noun"
+msgid "Price"
+msgstr "Cena"
+
+#: includes/class-freemius.php:20242
+msgctxt "a positive response"
+msgid "Right on"
+msgstr "Świetnie"
+
+#: includes/class-freemius.php21377, includes/class-freemius.php21662,
+#: includes/class-freemius.php21715, includes/class-freemius.php:21822
+msgctxt ""
+"something somebody says when they are thinking about what you have just "
+"said."
+msgid "Hmm"
+msgstr "Hmm"
+
+#: includes/class-freemius.php21391, templates/account.php132,
+#: templates/add-ons.php250, templates/account/partials/addon.php:51
+msgctxt "trial period"
+msgid "Trial"
+msgstr "Wersja próbna"
+
+#: includes/class-freemius.php:23153
+msgctxt "as congratulations"
+msgid "Congrats"
+msgstr "Gratulacje"
+
+#: includes/class-freemius.php:23418
+msgctxt "advance notice of something that will need attention."
+msgid "Heads up"
+msgstr "Uwaga"
+
+#: includes/class-freemius.php24078, templates/forms/trial-start.php:53
+msgctxt "call to action"
+msgid "Start free trial"
+msgstr "Rozpocznij bezpłatną wersję próbną"
+
+#: includes/fs-plugin-info-dialog.php543,
+#: templates/account/partials/addon.php:390
+msgctxt "verb"
+msgid "Purchase"
+msgstr "Kup"
+
+#: templates/account.php129, templates/account/partials/addon.php:48
+msgctxt "verb"
+msgid "Upgrade"
+msgstr "Ulepsz"
+
+#: templates/account.php131, templates/account/partials/addon.php50,
+#: templates/account/partials/site.php:320
+msgctxt "verb"
+msgid "Downgrade"
+msgstr "Przejdź na niższą wersję"
+
+#: templates/account.php684, templates/account/billing.php:21
+msgctxt "verb"
+msgid "Edit"
+msgstr "Edytuj"
+
+#: templates/account.php660, templates/account.php923,
+#: templates/account/partials/site.php250,
+#: templates/account/partials/site.php:272
+msgctxt "verb"
+msgid "Show"
+msgstr "Pokaż"
+
+#: templates/account.php:917
+msgctxt "verb"
+msgid "Hide"
+msgstr "Ukryj"
+
+#: templates/connect.php362, templates/connect.php692,
+#: templates/forms/deactivation/retry-skip.php:20
+msgctxt "verb"
+msgid "Skip"
+msgstr "Pomiń"
+
+#: templates/debug.php577, templates/debug.php693,
+#: templates/account/partials/addon.php:440
+msgctxt "verb"
+msgid "Delete"
+msgstr "Usuń"
+
+#: templates/account/billing.php:22
+msgctxt "verb"
+msgid "Update"
+msgstr "Zaktualizuj"
+
+#: templates/connect/permissions-group.php31, templates/forms/optout.php26,
+#: templates/js/permissions.php:78
+msgctxt "verb"
+msgid "Opt Out"
+msgstr "Wypisz się"
+
+#: templates/connect/permissions-group.php32, templates/js/permissions.php:77
+msgctxt "verb"
+msgid "Opt In"
+msgstr "Zapisz się"
+
+#: includes/fs-plugin-info-dialog.php:772
+msgctxt "as download latest version"
+msgid "Download Latest Free Version"
+msgstr "Pobierz najnowszą bezpłatną wersję"
+
+#: includes/fs-plugin-info-dialog.php773, templates/account.php110,
+#: templates/add-ons.php37, templates/account/partials/addon.php:30
+msgctxt "as download latest version"
+msgid "Download Latest"
+msgstr "Pobierz najnowszą"
+
+#: includes/fs-plugin-info-dialog.php:999
+msgctxt "Plugin installer section title"
+msgid "Description"
+msgstr "Opis"
+
+#: includes/fs-plugin-info-dialog.php:1000
+msgctxt "Plugin installer section title"
+msgid "Installation"
+msgstr "Instalacja"
+
+#: includes/fs-plugin-info-dialog.php:1001
+msgctxt "Plugin installer section title"
+msgid "FAQ"
+msgstr "FAQ"
+
+#: includes/fs-plugin-info-dialog.php:1003
+msgctxt "Plugin installer section title"
+msgid "Changelog"
+msgstr "Historia zmian"
+
+#: includes/fs-plugin-info-dialog.php:1004
+msgctxt "Plugin installer section title"
+msgid "Reviews"
+msgstr "Recenzje"
+
+#: includes/fs-plugin-info-dialog.php:1005
+msgctxt "Plugin installer section title"
+msgid "Other Notes"
+msgstr "Inne uwagi"
+
+#: includes/fs-plugin-info-dialog.php:1020
+msgctxt "Plugin installer section title"
+msgid "Features & Pricing"
+msgstr "Funkcje i cennik"
+
+#: includes/fs-plugin-info-dialog.php:1102
+msgctxt "e.g. Professional Plan"
+msgid "%s Plan"
+msgstr "%s plan"
+
+#: includes/fs-plugin-info-dialog.php:1128
+msgctxt "e.g. the best product"
+msgid "Best"
+msgstr "Najlepszy"
+
+#: includes/fs-plugin-info-dialog.php1134,
+#: includes/fs-plugin-info-dialog.php:1154
+msgctxt "as every month"
+msgid "Monthly"
+msgstr "Miesięcznie"
+
+#: includes/fs-plugin-info-dialog.php:1137
+msgctxt "as once a year"
+msgid "Annual"
+msgstr "Rocznie"
+
+#: includes/fs-plugin-info-dialog.php:1156
+msgctxt "as once a year"
+msgid "Annually"
+msgstr "Rocznie"
+
+#: includes/fs-plugin-info-dialog.php:1158
+msgctxt "as once a year"
+msgid "Once"
+msgstr "Raz"
+
+#: includes/fs-plugin-info-dialog.php1154,
+#: includes/fs-plugin-info-dialog.php1156,
+#: includes/fs-plugin-info-dialog.php:1158
+msgctxt "e.g. billed monthly"
+msgid "Billed %s"
+msgstr "Fakturowane %s"
+
+#: includes/fs-plugin-info-dialog.php1178,
+#: templates/plugin-info/features.php:81
+msgctxt "as monthly period"
+msgid "mo"
+msgstr "mies."
+
+#: includes/fs-plugin-info-dialog.php1185,
+#: templates/plugin-info/features.php:79
+msgctxt "as annual period"
+msgid "year"
+msgstr "rok"
+
+#: includes/fs-plugin-info-dialog.php1315, templates/account.php121,
+#: templates/debug.php300, templates/debug.php342, templates/debug.php603,
+#: templates/account/partials/addon.php:41
+msgctxt "product version"
+msgid "Version"
+msgstr "Wersja"
+
+#: includes/fs-plugin-info-dialog.php:1322
+msgctxt "as the plugin author"
+msgid "Author"
+msgstr "Autor"
+
+#: includes/fs-plugin-info-dialog.php1334, templates/account.php:540
+#. translators: %s: time period (e.g. "2 hours" ago)
+msgctxt "x-ago"
+msgid "%s ago"
+msgstr "%s temu"
+
+#: templates/account.php:126
+msgctxt "as synchronize license"
+msgid "Sync License"
+msgstr "Synchronizuj licencję"
+
+#: templates/account.php135, templates/debug.php492,
+#: includes/customizer/class-fs-customizer-upsell-control.php109,
+#: templates/account/partials/addon.php:54
+msgctxt "as product pricing plan"
+msgid "Plan"
+msgstr "Plan"
+
+#: templates/account.php370, templates/account/partials/addon.php:345
+msgctxt "as synchronize"
+msgid "Sync"
+msgstr "Synchronizuj"
+
+#: templates/account.php:440
+msgctxt "as secret encryption key missing"
+msgid "No Secret"
+msgstr "Brak tajnego klucza"
+
+#: templates/account.php:788
+msgctxt "as software license"
+msgid "License"
+msgstr "Licencja"
+
+#: templates/add-ons.php:229
+msgctxt "active add-on"
+msgid "Active"
+msgstr "Aktywny"
+
+#: templates/add-ons.php:230
+msgctxt "installed add-on"
+msgid "Installed"
+msgstr "Zainstalowany"
+
+#: templates/admin-notice.php17, templates/forms/license-activation.php245,
+#: templates/forms/resend-key.php:80
+msgctxt "as close a window"
+msgid "Dismiss"
+msgstr "Odrzuć"
+
+#: templates/connect.php:118
+#. translators: %s: name (e.g. Hey John,)
+msgctxt "greeting"
+msgid "Hey %s,"
+msgstr "Cześć %s,"
+
+#: templates/connect.php:879
+msgctxt "as in the process of sending an email"
+msgid "Sending email"
+msgstr "Wysyłanie e-maila"
+
+#: templates/connect.php:880
+msgctxt "as activating plugin"
+msgid "Activating"
+msgstr "Aktywowanie"
+
+#: templates/debug.php:17
+msgctxt "as turned off"
+msgid "Off"
+msgstr "Wyłączone"
+
+#: templates/debug.php:18
+msgctxt "as turned on"
+msgid "On"
+msgstr "Włączone"
+
+#: templates/debug.php:32
+msgctxt "as code debugging"
+msgid "Debugging"
+msgstr "Debugowanie"
+
+#: templates/debug.php:38
+msgctxt "timer for auto-disabling debug"
+msgid "Auto off in:"
+msgstr "Auto-wyłączenie za:"
+
+#: templates/debug.php:295
+msgctxt "as software development kit versions"
+msgid "SDK Versions"
+msgstr "Wersje SDK"
+
+#: templates/debug.php:344
+msgctxt "as application program interface"
+msgid "API"
+msgstr "API"
+
+#: templates/debug.php:397
+msgctxt "as connection was successful"
+msgid "Connected"
+msgstr "Połączono"
+
+#: templates/debug.php:399
+msgctxt "as connection blocked"
+msgid "Blocked"
+msgstr "Zablokowane"
+
+#: templates/debug.php:400
+msgctxt "API connectivity state is unknown"
+msgid "No requests yet"
+msgstr "Brak żądań"
+
+#: templates/debug.php:479
+msgctxt "like websites"
+msgid "Sites"
+msgstr "Strony"
+
+#: templates/debug.php:727
+msgctxt "as expiration date"
+msgid "Expiration"
+msgstr "Wygaśnięcie"
+
+#: includes/debug/class-fs-debug-bar-panel.php51,
+#: templates/debug/api-calls.php54, templates/debug/logger.php:62
+msgctxt "milliseconds"
+msgid "ms"
+msgstr "ms"
+
+#: includes/managers/class-fs-clone-manager.php:1329
+msgctxt "Clone resolution admin notice products list label"
+msgid "Products"
+msgstr "Produkty"
+
+#: includes/managers/class-fs-clone-manager.php:1436
+msgctxt "\"The <product_label>\", e.g.: \"The plugin\""
+msgid "The %s's"
+msgstr "%s"
+
+#: templates/debug/api-calls.php:71
+msgctxt "as file/folder path"
+msgid "Path"
+msgstr "Ścieżka"
+
+#: templates/debug/plugins-themes-sync.php21,
+#: templates/debug/scheduled-crons.php:76
+msgctxt "seconds"
+msgid "sec"
+msgstr "s"
+
+#: templates/forms/email-address-update.php33,
+#: templates/forms/user-change.php:81
+msgctxt "close window"
+msgid "Dismiss"
+msgstr "Odrzuć"
+
+#: templates/forms/premium-versions-upgrade-handler.php:75
+msgctxt "close a window"
+msgid "Dismiss"
+msgstr "Odrzuć"
+
+#: templates/account/partials/activate-license-button.php:50
+msgctxt "as 5 licenses left"
+msgid "%s left"
+msgstr "Pozostało %s"
